@@ -1,4 +1,6 @@
-# 50 Shades of Paid — Static Site
+# Kadena Tate (kadenatate.com) Static Site
+
+The Kadena Tate brand site. Not the 50 Shades of Paid site, which is the separate 50sop-site repository at 50shadesofpaid.com. Colors and fonts follow the Visual Intelligence Standard, Version 1.1 (approved December 4, 2026): navy #0B1B31, gold #C9A457, Cormorant Garamond and Inter, wine and oxblood on buttons only.
 
 Static HTML site for **kadenatate.com**, deployed via GitHub and Cloudflare Pages.
 

@@ -9,22 +9,22 @@
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#1B2A4A">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0B1B31">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root {
-  --cream: #F5F0E8;
-  --cream-dark: #EDE6D9;
-  --brown: #6B3F1E;
-  --brown-dark: #4A2B12;
-  --brown-light: #8B5A34;
-  --gold: #C9963B;
-  --gold-light: #E8B86D;
-  --claret: #6B2737;
-  --text: #1C1209;
-  --text-mid: #6B5C4E;
-  --text-light: #A8967E;
-  --border: rgba(107,63,30,0.15);
+  --cream: #F7F1E5;
+  --cream-dark: #EFE6D4;
+  --brown: #0B1B31;
+  --brown-dark: #0B1B31;
+  --brown-light: #102540;
+  --gold: #C9A457;
+  --gold-light: #C9A457;
+  --claret: #651B25;
+  --text: #101820;
+  --text-mid: #56575D;
+  --text-light: #8A8174;
+  --border: rgba(11,27,49,0.15);
   --white: #FFFFFF;
 }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -32,7 +32,7 @@ html { scroll-behavior: smooth; }
 body {
   background: var(--cream);
   color: var(--text);
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 17px;
   line-height: 1.75;
   overflow-x: hidden;
@@ -43,9 +43,9 @@ nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 100;
   display: flex; align-items: center;
   padding: 20px 56px;
-  background: rgba(8,8,8,0.97);
+  background: rgba(11,27,49,0.97);
   backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(201,150,59,0.15);
+  border-bottom: 1px solid rgba(201,164,87,0.15);
 }
 .nav-logo-wrap {
   display: inline-block;
@@ -59,7 +59,7 @@ nav {
   margin: 0 auto;
 }
 .nav-links a {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 12px; font-weight: 400; letter-spacing: 2.5px;
   text-transform: uppercase; text-decoration: none;
   color: rgba(255,255,255,0.85); transition: color 0.3s;
@@ -70,30 +70,30 @@ nav {
 
 /* TYPOGRAPHY */
 .eyebrow {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 11px; font-weight: 500; letter-spacing: 3.5px;
   text-transform: uppercase; color: var(--gold);
   display: block; margin-bottom: 18px;
 }
 h1 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: clamp(44px, 6vw, 80px);
   font-weight: 400; line-height: 1.08; color: var(--text);
 }
 h1 em { font-style: italic; color: var(--brown); }
 h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: clamp(30px, 4vw, 52px);
   font-weight: 400; line-height: 1.12; color: var(--text);
 }
 h2 em { font-style: italic; color: var(--brown); }
 h3 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 24px; font-weight: 400; color: var(--text);
   line-height: 1.3;
 }
 h4 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 19px; font-weight: 400; color: var(--text);
   line-height: 1.35;
 }
@@ -102,37 +102,37 @@ p { color: var(--text-mid); line-height: 1.8; }
 /* BUTTONS */
 .btn-primary {
   display: inline-block;
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 11px; font-weight: 500; letter-spacing: 2.5px;
   text-transform: uppercase; text-decoration: none;
   color: #fff; background: var(--claret);
   padding: 16px 40px; border: none; cursor: pointer;
   transition: all 0.3s;
 }
-.btn-primary:hover { background: #561f2c; }
+.btn-primary:hover { background: #7A2431; }
 .btn-outline {
   display: inline-block;
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 11px; font-weight: 500; letter-spacing: 2.5px;
   text-transform: uppercase; text-decoration: none;
   color: #fff; background: var(--brown);
   padding: 16px 40px; border: none; cursor: pointer;
   transition: all 0.3s;
 }
-.btn-outline:hover { background: #572f13; }
+.btn-outline:hover { background: #102540; }
 .btn-gold {
   display: inline-block;
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 11px; font-weight: 500; letter-spacing: 2.5px;
   text-transform: uppercase; text-decoration: none;
   color: #fff; background: var(--gold);
   padding: 16px 40px; border: none; cursor: pointer;
   transition: all 0.3s;
 }
-.btn-gold:hover { background: #a87a28; }
+.btn-gold:hover { background: #AD8431; }
 .btn-text {
   display: inline-block;
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 11px; font-weight: 500; letter-spacing: 2px;
   text-transform: uppercase; text-decoration: none; color: var(--brown);
   border-bottom: 1px solid var(--gold); padding-bottom: 2px;
@@ -166,7 +166,7 @@ section { padding: 100px 56px; }
   display: flex; flex-direction: column; justify-content: center;
 }
 .about-hero-sub {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-style: italic;
   font-size: 19px;
   color: var(--text-mid);
@@ -187,10 +187,10 @@ section { padding: 100px 56px; }
   position: absolute; inset: 0;
   display: flex; flex-direction: column; justify-content: flex-end;
   padding: 48px;
-  background: linear-gradient(to top, rgba(74,43,18,0.75) 0%, transparent 55%);
+  background: linear-gradient(to top, rgba(11,27,49,0.75) 0%, transparent 55%);
 }
 .about-hero-tag {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-style: italic;
   font-size: 22px;
   color: rgba(255,255,255,0.95);
@@ -199,7 +199,7 @@ section { padding: 100px 56px; }
 }
 .about-hero-role {
   display: block;
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-style: normal;
   font-size: 11px;
   font-weight: 500;
@@ -216,7 +216,7 @@ section { padding: 100px 56px; }
   max-width: 1140px; margin: 0 auto;
 }
 .lead-eyebrow {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 11px; font-weight: 500; letter-spacing: 3.5px;
   text-transform: uppercase; color: var(--gold);
 }
@@ -225,7 +225,7 @@ section { padding: 100px 56px; }
 .lead-body p em {
   font-style: italic;
   color: var(--brown);
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 19px;
 }
 .lead-body p strong {
@@ -239,7 +239,7 @@ section { padding: 100px 56px; }
   max-width: 720px; margin: 0 auto 72px; text-align: center;
 }
 .bios-intro p {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-style: italic;
   font-size: 20px;
   color: var(--text-mid);
@@ -255,7 +255,7 @@ section { padding: 100px 56px; }
 }
 .bio-row:first-of-type { border-top: 1px solid var(--border); }
 .bio-label {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 3px;
@@ -263,14 +263,14 @@ section { padding: 100px 56px; }
   color: var(--gold);
 }
 .bio-label-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 22px;
   color: var(--text);
   margin-top: 8px;
   line-height: 1.2;
 }
 .bio-wordcount {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 11px;
   font-style: italic;
   color: var(--text-light);
@@ -289,7 +289,7 @@ section { padding: 100px 56px; }
 .bio-copy-btn {
   margin-top: 18px;
   display: inline-block;
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 2px;
@@ -306,7 +306,7 @@ section { padding: 100px 56px; }
 
 /* JOURNEY / DUAL-TRACK TIMELINE */
 .journey-section {
-  background: #0F0A06;
+  background: #0B1B31;
   padding: 140px 56px 120px;
   color: var(--white);
   position: relative;
@@ -317,8 +317,8 @@ section { padding: 100px 56px; }
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse at 20% 10%, rgba(201,150,59,0.09) 0%, transparent 55%),
-    radial-gradient(ellipse at 85% 90%, rgba(107,63,30,0.18) 0%, transparent 55%);
+    radial-gradient(ellipse at 20% 10%, rgba(201,164,87,0.09) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 90%, rgba(11,27,49,0.18) 0%, transparent 55%);
   pointer-events: none;
 }
 .journey-section > * { position: relative; z-index: 1; }
@@ -327,7 +327,7 @@ section { padding: 100px 56px; }
 .journey-section h2 em {
   color: var(--gold-light);
   font-style: italic;
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
 }
 .journey-intro {
   max-width: 780px; margin: 0 auto 28px; text-align: center;
@@ -355,7 +355,7 @@ section { padding: 100px 56px; }
 .journey-legend-dot.personal { background: var(--gold-light); }
 .journey-legend-dot.professional { background: #E8D4B5; opacity: 0.5; border: 1px solid rgba(255,255,255,0.3); }
 .journey-legend-label {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 2.5px;
@@ -374,8 +374,8 @@ section { padding: 100px 56px; }
   width: 1px;
   background: linear-gradient(to bottom,
     transparent 0%,
-    rgba(201,150,59,0.4) 8%,
-    rgba(201,150,59,0.4) 92%,
+    rgba(201,164,87,0.4) 8%,
+    rgba(201,164,87,0.4) 92%,
     transparent 100%);
   transform: translateX(-50%);
 }
@@ -397,7 +397,7 @@ section { padding: 100px 56px; }
   z-index: 2;
 }
 .phase-marker-number {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 14px;
   font-style: italic;
   color: var(--gold-light);
@@ -406,21 +406,21 @@ section { padding: 100px 56px; }
   letter-spacing: 1px;
 }
 .phase-marker-label {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 22px;
   color: var(--white);
   text-align: center;
   line-height: 1.2;
   padding: 14px 22px;
-  background: #0F0A06;
-  border: 1px solid rgba(201,150,59,0.45);
+  background: #0B1B31;
+  border: 1px solid rgba(201,164,87,0.45);
   border-radius: 2px;
   white-space: nowrap;
   position: relative;
-  box-shadow: 0 0 0 8px #0F0A06;
+  box-shadow: 0 0 0 8px #0B1B31;
 }
 .phase-marker-years {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 10px;
   letter-spacing: 2.5px;
   text-transform: uppercase;
@@ -438,7 +438,7 @@ section { padding: 100px 56px; }
 }
 .phase-card:hover {
   background: rgba(255,255,255,0.05);
-  border-color: rgba(201,150,59,0.25);
+  border-color: rgba(201,164,87,0.25);
 }
 .phase-card-left {
   margin-right: 40px;
@@ -448,7 +448,7 @@ section { padding: 100px 56px; }
   margin-left: 40px;
 }
 .phase-card-kind {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 2.8px;
@@ -456,9 +456,9 @@ section { padding: 100px 56px; }
   margin-bottom: 14px;
 }
 .phase-card-kind.personal { color: var(--gold-light); }
-.phase-card-kind.professional { color: rgba(232,212,181,0.75); }
+.phase-card-kind.professional { color: rgba(228,213,187,0.75); }
 .phase-card-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 21px;
   color: var(--white);
   line-height: 1.3;
@@ -510,14 +510,14 @@ section { padding: 100px 56px; }
   position: absolute;
   right: -40px; top: 50%;
   width: 40px; height: 1px;
-  background: linear-gradient(to right, rgba(201,150,59,0.4), rgba(201,150,59,0.1));
+  background: linear-gradient(to right, rgba(201,164,87,0.4), rgba(201,164,87,0.1));
 }
 .phase-card-right::before {
   content: "";
   position: absolute;
   left: -40px; top: 50%;
   width: 40px; height: 1px;
-  background: linear-gradient(to left, rgba(201,150,59,0.4), rgba(201,150,59,0.1));
+  background: linear-gradient(to left, rgba(201,164,87,0.4), rgba(201,164,87,0.1));
 }
 
 /* Empty cells where one column is blank for a phase */
@@ -532,7 +532,7 @@ section { padding: 100px 56px; }
   border-top: 1px solid rgba(255,255,255,0.1);
 }
 .journey-closing p {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-style: italic;
   font-size: 22px;
   color: rgba(255,255,255,0.85);
@@ -567,7 +567,7 @@ section { padding: 100px 56px; }
 }
 .book-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 16px 40px rgba(107,63,30,0.08);
+  box-shadow: 0 16px 40px rgba(11,27,49,0.08);
 }
 .book-cover {
   aspect-ratio: 2 / 3;
@@ -589,7 +589,7 @@ section { padding: 100px 56px; }
   display: block;
 }
 .book-cover-text {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-style: italic;
   font-size: 15px;
   color: var(--gold-light);
@@ -605,14 +605,14 @@ section { padding: 100px 56px; }
 .book-cover.coming-soon .book-cover-text {
   color: var(--brown);
   font-style: normal;
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 3px;
   text-transform: uppercase;
 }
 .book-cover.coming-soon .book-cover-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-style: italic;
   font-size: 18px;
   color: var(--brown);
@@ -622,7 +622,7 @@ section { padding: 100px 56px; }
   font-weight: 400;
 }
 .book-status {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 9px;
   font-weight: 500;
   letter-spacing: 2.5px;
@@ -631,14 +631,14 @@ section { padding: 100px 56px; }
   margin-bottom: 8px;
 }
 .book-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 21px;
   color: var(--text);
   line-height: 1.25;
   margin-bottom: 10px;
 }
 .book-role {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-style: italic;
   font-size: 13px;
   color: var(--text-light);
@@ -653,7 +653,7 @@ section { padding: 100px 56px; }
 }
 .book-cta {
   display: inline-block;
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 2.5px;
@@ -672,7 +672,7 @@ section { padding: 100px 56px; }
   display: flex; flex-direction: column; gap: 8px;
 }
 .waitlist-form input[type="email"] {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 13px;
   padding: 11px 14px;
   border: 1px solid var(--border);
@@ -684,7 +684,7 @@ section { padding: 100px 56px; }
   outline: none; border-color: var(--gold);
 }
 .waitlist-form button {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 2.5px;
@@ -697,7 +697,7 @@ section { padding: 100px 56px; }
 }
 .waitlist-form button:hover { background: var(--brown-dark); }
 .waitlist-success {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-style: italic;
   font-size: 14px;
   color: var(--brown);
@@ -708,14 +708,14 @@ section { padding: 100px 56px; }
 
 /* QUOTE INTERLUDE */
 .quote-section {
-  background: var(--midnight, #1B2A4A);
+  background: var(--midnight, #0B1B31);
   padding: 120px 56px;
   text-align: center;
-  border-top: 1px solid rgba(201,150,59,0.25);
-  border-bottom: 1px solid rgba(201,150,59,0.25);
+  border-top: 1px solid rgba(201,164,87,0.25);
+  border-bottom: 1px solid rgba(201,164,87,0.25);
 }
 .quote-mark {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 92px;
   color: var(--gold);
   line-height: 0.5;
@@ -724,10 +724,10 @@ section { padding: 100px 56px; }
   opacity: 0.8;
 }
 .quote-body {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: clamp(26px, 3.5vw, 40px);
   font-style: italic;
-  color: #F5F0E8;
+  color: #F7F1E5;
   line-height: 1.3;
   max-width: 900px;
   margin: 0 auto;
@@ -735,13 +735,13 @@ section { padding: 100px 56px; }
 .quote-body em { color: var(--gold); font-style: italic; }
 .quote-attr {
   display: block;
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-style: normal;
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 3.5px;
   text-transform: uppercase;
-  color: rgba(232, 184, 109, 0.85);
+  color: rgba(201,164,87, 0.85);
   margin-top: 36px;
 }
 
@@ -776,7 +776,7 @@ section { padding: 100px 56px; }
 .connect-section { background: var(--cream); padding: 120px 56px; }
 .connect-intro { text-align: center; max-width: 720px; margin: 0 auto 72px; }
 .connect-intro p {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-style: italic;
   font-size: 20px;
   color: var(--text-mid);
@@ -799,10 +799,10 @@ section { padding: 100px 56px; }
 }
 .connect-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 20px 50px rgba(107,63,30,0.08);
+  box-shadow: 0 20px 50px rgba(11,27,49,0.08);
 }
 .connect-card-eyebrow {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 3px;
@@ -811,7 +811,7 @@ section { padding: 100px 56px; }
   margin-bottom: 18px;
 }
 .connect-card-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 32px;
   color: var(--text);
   line-height: 1.15;
@@ -850,7 +850,7 @@ section { padding: 100px 56px; }
 
 /* FOOTER */
 footer {
-  background: #000000;
+  background: #101820;
   padding: 72px 56px 40px;
   border-top: 1px solid rgba(255,255,255,0.08);
 }
@@ -867,20 +867,20 @@ footer {
   mix-blend-mode: screen; opacity: 0.95;
 }
 .footer-role {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 15px; font-style: italic;
   color: rgba(255,255,255,0.75);
   line-height: 1.45;
   margin-bottom: 2px;
 }
 .footer-location {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 13px; letter-spacing: 0.3px;
   color: rgba(255,255,255,0.55);
   margin-top: 14px;
 }
 .footer-email-label {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 10px; font-weight: 500; letter-spacing: 3px;
   text-transform: uppercase;
   color: var(--gold);
@@ -888,11 +888,11 @@ footer {
   margin-bottom: 8px;
 }
 .footer-email {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 14px;
   color: rgba(255,255,255,0.85);
   text-decoration: none;
-  border-bottom: 1px solid rgba(201,150,59,0.4);
+  border-bottom: 1px solid rgba(201,164,87,0.4);
   padding-bottom: 2px;
   transition: color 0.3s, border-color 0.3s;
 }
@@ -904,7 +904,7 @@ footer {
   gap: 40px;
 }
 .footer-col-title {
-  font-family: 'Jost', sans-serif; font-size: 10px; font-weight: 500;
+  font-family: 'Inter', sans-serif; font-size: 10px; font-weight: 500;
   letter-spacing: 3px; text-transform: uppercase; color: var(--gold);
   margin-bottom: 20px;
 }
@@ -919,7 +919,7 @@ footer {
 .footer-bottom {
   max-width: 1140px; margin: 0 auto;
   display: flex; justify-content: center; align-items: center;
-  font-family: 'Jost', sans-serif; font-size: 11px; letter-spacing: 1px;
+  font-family: 'Inter', sans-serif; font-size: 11px; letter-spacing: 1px;
   color: rgba(255,255,255,0.35);
   text-align: center;
 }
@@ -956,7 +956,7 @@ footer {
     order: 3;
     margin: 16px 0 0;
     padding-top: 16px;
-    border-top: 1px solid rgba(201,150,59,0.15);
+    border-top: 1px solid rgba(201,164,87,0.15);
   }
   .nav-links.mobile-open { display: flex; }
   .nav-links li { width: 100%; padding: 10px 0; }
@@ -1156,7 +1156,7 @@ footer {
   <div class="journey-intro fade-in">
     <span class="eyebrow">The Journey</span>
     <h2>The frameworks<br><em>came from the reckoning.</em></h2>
-    <div class="thin-rule center" style="background:rgba(201,150,59,0.45)"></div>
+    <div class="thin-rule center" style="background:rgba(201,164,87,0.45)"></div>
     <p>Every framework I teach came from a lesson I lived first. On the left, what was happening in my life. On the right, what was happening in the work. They are not two separate stories.<br><em>They are the same story.</em></p>
   </div>
 
@@ -1292,7 +1292,7 @@ footer {
     <p>Most growth advice focuses on improving the founder. Work harder. Show up more. Get better tools. That logic breaks at scale.</p>
     <p>When a business depends on the founder to decide, approve, and intervene, growth concentrates pressure instead of creating freedom.</p>
     <p>This work starts from a different premise. Until decisions live somewhere other than the founder's head, delegation will fail. Until revenue is carried by infrastructure, it will require constant presence.</p>
-    <p style="margin-top:24px;color:rgba(255,255,255,0.9);font-family:'Playfair Display',serif;font-style:italic;font-size:19px">That is the work.</p>
+    <p style="margin-top:24px;color:rgba(255,255,255,0.9);font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px">That is the work.</p>
   </div>
 </div>
 
@@ -1445,7 +1445,7 @@ footer {
     </div>
   </div>
   <div class="footer-bottom">
-    <span>2005 to 2026. Kadena Tate DBA 50 Shades of Paid. All Rights Reserved.</span>
+    <span>2005 to 2027. Kadena Tate DBA 50 Shades of Paid. All Rights Reserved.</span>
   </div>
 </footer>
 

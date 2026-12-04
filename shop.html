@@ -9,24 +9,24 @@
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#1B2A4A">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0B1B31">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 
 :root {
-  --cream: #F5F0E8;
-  --cream-dark: #EDE6D9;
-  --brown: #6B3F1E;
-  --brown-dark: #4A2B12;
-  --brown-light: #8B5A34;
-  --gold: #C9963B;
-  --gold-light: #E8B86D;
-  --claret: #6B2737;
-  --claret-dark: #561f2c;
-  --text: #1C1209;
-  --text-mid: #6B5C4E;
-  --text-light: #A8967E;
-  --border: rgba(107,63,30,0.15);
+  --cream: #F7F1E5;
+  --cream-dark: #EFE6D4;
+  --brown: #0B1B31;
+  --brown-dark: #0B1B31;
+  --brown-light: #102540;
+  --gold: #C9A457;
+  --gold-light: #C9A457;
+  --claret: #651B25;
+  --claret-dark: #7A2431;
+  --text: #101820;
+  --text-mid: #56575D;
+  --text-light: #8A8174;
+  --border: rgba(11,27,49,0.15);
   --white: #FFFFFF;
 }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -34,7 +34,7 @@ html { scroll-behavior: smooth; }
 body {
   background: var(--cream);
   color: var(--text);
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 17px;
   line-height: 1.75;
   overflow-x: hidden;
@@ -45,9 +45,9 @@ nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 100;
   display: flex; align-items: center;
   padding: 20px 56px;
-  background: rgba(8,8,8,0.97);
+  background: rgba(11,27,49,0.97);
   backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(201,150,59,0.15);
+  border-bottom: 1px solid rgba(201,164,87,0.15);
 }
 .nav-logo-wrap {
   display: inline-block;
@@ -61,7 +61,7 @@ nav {
   margin: 0 auto;
 }
 .nav-links a {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 12px; font-weight: 400; letter-spacing: 2.5px;
   text-transform: uppercase; text-decoration: none;
   color: rgba(255,255,255,0.85); transition: color 0.3s;
@@ -70,26 +70,26 @@ nav {
 
 /* TYPOGRAPHY */
 .eyebrow {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 11px; font-weight: 500; letter-spacing: 3.5px;
   text-transform: uppercase; color: var(--gold);
   display: block; margin-bottom: 18px;
 }
 h1 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: clamp(44px, 6vw, 80px);
   font-weight: 400; line-height: 1.08; color: var(--text);
 }
 h1 em { font-style: italic; color: var(--brown); }
 h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: clamp(26px, 3vw, 34px);
   font-weight: 400; line-height: 1.15; color: var(--text);
   letter-spacing: -0.01em;
 }
 h2 em { font-style: italic; color: var(--brown); }
 h3 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 22px; font-weight: 400; color: var(--text);
   line-height: 1.25;
 }
@@ -117,7 +117,7 @@ section { padding: 100px 56px; }
   margin-bottom: 28px;
 }
 .shop-hero p.lede {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-style: italic;
   font-size: clamp(18px, 2vw, 22px);
   color: var(--text-mid);
@@ -142,11 +142,11 @@ section { padding: 100px 56px; }
   display: flex; flex-direction: column;
   position: relative;
   transition: transform 0.5s cubic-bezier(0.22,1,0.36,1), box-shadow 0.5s ease;
-  box-shadow: 0 1px 3px rgba(74,43,18,0.05);
+  box-shadow: 0 1px 3px rgba(11,27,49,0.05);
 }
 .offer-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 20px 50px rgba(74,43,18,0.1);
+  box-shadow: 0 20px 50px rgba(11,27,49,0.1);
 }
 .offer-card::before {
   content: ''; position: absolute; top: 0; left: 0; right: 0;
@@ -168,14 +168,14 @@ section { padding: 100px 56px; }
   display: flex; flex-direction: column; flex-grow: 1;
 }
 .offer-number {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 11px; letter-spacing: 3px;
   color: var(--gold); font-weight: 500;
   text-transform: uppercase;
   margin-bottom: 16px;
 }
 .offer-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 26px; font-weight: 400; line-height: 1.2;
   color: var(--text);
   margin-bottom: 20px;
@@ -184,7 +184,7 @@ section { padding: 100px 56px; }
 .offer-title em { font-style: italic; color: var(--brown); }
 
 .offer-tagline {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-style: italic; font-weight: 400;
   font-size: 18px; line-height: 1.55;
   color: var(--brown);
@@ -203,7 +203,7 @@ details {
   margin-bottom: 28px;
 }
 details summary {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 11px; font-weight: 500; letter-spacing: 2.5px;
   text-transform: uppercase; color: var(--brown);
   cursor: pointer; list-style: none;
@@ -214,12 +214,12 @@ details summary {
 details summary::-webkit-details-marker { display: none; }
 details summary::after {
   content: '+';
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 20px; color: var(--gold);
   transition: transform 0.3s ease;
 }
 details[open] summary::after { content: '−'; }
-details summary:hover { color: var(--claret); }
+details summary:hover { color: #795B23; }
 .details-content { padding: 4px 0 20px; animation: fadeIn 0.4s ease; }
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(-4px); }
@@ -227,7 +227,7 @@ details summary:hover { color: var(--claret); }
 }
 .details-section { margin-bottom: 22px; }
 .details-label {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 10px; font-weight: 500; letter-spacing: 3px;
   text-transform: uppercase; color: var(--gold);
   margin-bottom: 10px;
@@ -261,14 +261,14 @@ details summary:hover { color: var(--claret); }
 }
 .investment { display: flex; flex-direction: column; }
 .investment-label {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 10px; letter-spacing: 3px;
   text-transform: uppercase;
   color: var(--text-light);
   margin-bottom: 4px;
 }
 .investment-amount {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 28px; font-weight: 400; color: var(--text);
   letter-spacing: -0.01em;
 }
@@ -276,7 +276,7 @@ details summary:hover { color: var(--claret); }
 /* CTA button (claret base, gold on hover) */
 .cta-button {
   display: inline-block;
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 11px; font-weight: 500; letter-spacing: 2.5px;
   text-transform: uppercase; text-decoration: none;
   color: #fff; background: var(--claret);
@@ -295,7 +295,7 @@ details summary:hover { color: var(--claret); }
   .nav-links {
     display: none; width: 100%; flex-direction: column; gap: 0;
     order: 3; margin: 16px 0 0; padding-top: 16px;
-    border-top: 1px solid rgba(201,150,59,0.15);
+    border-top: 1px solid rgba(201,164,87,0.15);
   }
   .nav-links.mobile-open { display: flex; }
   .nav-links li { width: 100%; padding: 10px 0; }
@@ -326,7 +326,7 @@ details summary:hover { color: var(--claret); }
 
 /* FOOTER (identical to index.html) */
 footer {
-  background: #000000;
+  background: #101820;
   padding: 72px 56px 40px;
 }
 .footer-top {
@@ -342,20 +342,20 @@ footer {
   mix-blend-mode: screen; opacity: 0.95;
 }
 .footer-role {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 15px; font-style: italic;
   color: rgba(255,255,255,0.75);
   line-height: 1.45;
   margin-bottom: 2px;
 }
 .footer-location {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 13px; letter-spacing: 0.3px;
   color: rgba(255,255,255,0.55);
   margin-top: 14px;
 }
 .footer-email-label {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 10px; font-weight: 500; letter-spacing: 3px;
   text-transform: uppercase;
   color: var(--gold);
@@ -363,11 +363,11 @@ footer {
   margin-bottom: 8px;
 }
 .footer-email {
-  font-family: 'Jost', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 14px;
   color: rgba(255,255,255,0.85);
   text-decoration: none;
-  border-bottom: 1px solid rgba(201,150,59,0.4);
+  border-bottom: 1px solid rgba(201,164,87,0.4);
   padding-bottom: 2px;
   transition: color 0.3s, border-color 0.3s;
 }
@@ -379,7 +379,7 @@ footer {
   gap: 40px;
 }
 .footer-col-title {
-  font-family: 'Jost', sans-serif; font-size: 10px; font-weight: 500;
+  font-family: 'Inter', sans-serif; font-size: 10px; font-weight: 500;
   letter-spacing: 3px; text-transform: uppercase; color: var(--gold);
   margin-bottom: 20px;
 }
@@ -394,7 +394,7 @@ footer {
 .footer-bottom {
   max-width: 1140px; margin: 0 auto;
   display: flex; justify-content: center; align-items: center;
-  font-family: 'Jost', sans-serif; font-size: 11px; letter-spacing: 1px;
+  font-family: 'Inter', sans-serif; font-size: 11px; letter-spacing: 1px;
   color: rgba(255,255,255,0.35);
   text-align: center;
 }
@@ -729,7 +729,7 @@ footer {
     </div>
   </div>
   <div class="footer-bottom">
-    <span>2005 to 2026. Kadena Tate DBA 50 Shades of Paid. All Rights Reserved.</span>
+    <span>2005 to 2027. Kadena Tate DBA 50 Shades of Paid. All Rights Reserved.</span>
   </div>
 </footer>
 
