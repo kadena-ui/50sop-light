@@ -5,3 +5,5 @@
 /newsletter.html https://www.linkedin.com/newsletters/50-shades-of-paid-7456008713242562561/ 301
 /newsletter https://www.linkedin.com/newsletters/50-shades-of-paid-7456008713242562561/ 301
 /images/blog/* /images/journal/:splat 301
+/blog.html /journal#growth-musings 301
+/blog /journal#growth-musings 301
