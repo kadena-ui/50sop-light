@@ -89,6 +89,6 @@ Mastermind deliverables (the 9 canvas PDFs, etc.) are NOT stored in this repo. A
 - Image assets are currently embedded as base64 inside the HTML files. If a redesign happens, consider extracting them into an `images/` folder to reduce HTML file size.
 
 
-## Growth Musings 2025 (December 6, 2026)
+## Growth Musings (December 6, 2026)
 
-The 125 earlier posts in `posts/` are the eighth Journal collection, Growth Musings 2025, listed on `journal.html` under `#growth-musings-2025`. They keep their addresses, their carousels and their original 50 Shades of Paid design. At Kadena's direction they are dated one per day, January 1 to May 5, 2025, in the order of the POSTS list in `blog.html`. The footer no longer links to an Archive; `blog.html` (served at /blog) stays live as the browse-by-growth-model view and is linked from the collection heading. Planned, in batches: a drawn graphic and a short written piece at the top of each of these posts, in the original branding.
+The 125 earlier posts in `posts/` are the eighth Journal collection, Growth Musings, listed on `journal.html` under `#growth-musings`. They keep their addresses, their carousels and their original 50 Shades of Paid design. At Kadena's direction they are dated one per day, January 1 to May 5, 2025, in the order of the POSTS list in `blog.html`. The footer no longer links to an Archive; `blog.html` (served at /blog) stays live as the browse-by-growth-model view and is linked from the collection heading. Planned, in batches: a drawn graphic and a short written piece at the top of each of these posts, in the original branding.
