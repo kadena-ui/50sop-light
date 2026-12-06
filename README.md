@@ -49,7 +49,11 @@ Each of these pages is self-contained: its styles, scripts and pictures are insi
 
 Current offers: The Study $2,500 (no call), The Salon $12,500 per founder (application and a call), The Advisory $35,000 (application and a call).
 
+The Journal is the new writing section: `journal.html` (served at /journal) lists seven collections, and each of the 161 pieces is its own page in `journal/` (served at /journal/<name>). The Journal pages share one logo file, `images/kadena-tate-logo.png`. `sitemap-journal.xml` lists every Journal address. The menu on the refreshed pages says Journal. The earlier blog is linked from the footer as Archive.
+
 Not changed in the refresh: `blog.html`, `posts/`, `mastermind.html`, `canvases.html`, `diagnostics.html`, `newsletter.html`, `shop.html`, `legal.html` and the stress test pages. They still carry the earlier design. The new menu does not link to the mastermind, shop, diagnostics or stress test pages.
+
+Redirects live in `_redirects`. The old mastermind address (/mastermind and /mastermind.html) now sends visitors to /the-salon. The `mastermind.html` file is kept in the repo for reference but is no longer shown.
 
 Forms on the new pages open an email to support@kadenatate.com. They are not yet connected to Kit.
 
