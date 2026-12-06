@@ -1,0 +1,50 @@
+# kadenatate.com welcomes search engines and AI assistants. The Archive folder holds retired pages.
+User-agent: *
+Allow: /
+Disallow: /Archive/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /Archive/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /Archive/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /Archive/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /Archive/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /Archive/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /Archive/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /Archive/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /Archive/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /Archive/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /Archive/
+
+User-agent: bingbot
+Allow: /
+Disallow: /Archive/
+
+Sitemap: https://kadenatate.com/sitemap.xml
