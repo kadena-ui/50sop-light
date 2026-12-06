@@ -37,6 +37,22 @@ Static HTML site for **kadenatate.com**, deployed via GitHub and Cloudflare Page
 
 All 13 HTML pages live at the repo root, alongside the favicon asset files.
 
+## December 2026 refresh
+
+Nine pages carry the December 2026 design and offers:
+
+- `index.html`, `about.html`, `media.html`, `contact.html` (replaced)
+- `work-with-me.html`, `testimonials.html` (new)
+- `the-study.html`, `the-salon.html`, `the-advisory.html` (new sales pages, served at /the-study, /the-salon and /the-advisory)
+
+Each of these pages is self-contained: its styles, scripts and pictures are inside the one file.
+
+Current offers: The Study $2,500 (no call), The Salon $12,500 per founder (application and a call), The Advisory $35,000 (application and a call).
+
+Not changed in the refresh: `blog.html`, `posts/`, `mastermind.html`, `canvases.html`, `diagnostics.html`, `newsletter.html`, `shop.html`, `legal.html` and the stress test pages. They still carry the earlier design. The new menu does not link to the mastermind, shop, diagnostics or stress test pages.
+
+Forms on the new pages open an email to support@kadenatate.com. They are not yet connected to Kit.
+
 ## Current state of the site
 
 - Every page has a consistent nav and footer
