@@ -51,6 +51,8 @@ Current offers: The Study $2,500 (no call), The Salon $12,500 per founder (appli
 
 Not changed in the refresh: `blog.html`, `posts/`, `mastermind.html`, `canvases.html`, `diagnostics.html`, `newsletter.html`, `shop.html`, `legal.html` and the stress test pages. They still carry the earlier design. The new menu does not link to the mastermind, shop, diagnostics or stress test pages.
 
+Redirects live in `_redirects`. The old mastermind address (/mastermind and /mastermind.html) now sends visitors to /the-salon. The `mastermind.html` file is kept in the repo for reference but is no longer shown.
+
 Forms on the new pages open an email to support@kadenatate.com. They are not yet connected to Kit.
 
 ## Current state of the site
