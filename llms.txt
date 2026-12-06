@@ -19,7 +19,7 @@
 ## Writing
 
 - [The Journal](https://kadenatate.com/journal): short pieces for established founders on decisions, revenue models, founder dependency and the life beyond the business.
-- [Growth Musings 2025](https://kadenatate.com/journal#growth-musings-2025): 125 earlier carousels from 50 Shades of Paid, one a day from January 1 to May 5, 2025.
+- [Growth Musings](https://kadenatate.com/journal#growth-musings): 125 short pieces on the ways expertise can earn, each with a drawing and a slide-by-slide carousel. Filter by growth model: service, subscription, product, licensing, education, media, marketplace and platform, data and intelligence, ecosystem.
 - [Revenue Remix on LinkedIn](https://www.linkedin.com/newsletters/50-shades-of-paid-7456008713242562561/): her newsletter, published Monday and Wednesday.
 - [50 Shades of Paid](https://50shadesofpaid.com/): her directory of growth moves and revenue models.
 
