@@ -7,3 +7,8 @@
 /images/blog/* /images/journal/:splat 301
 /blog.html /journal#growth-musings 301
 /blog /journal#growth-musings 301
+/home / 301
+/home.html / 301
+/author-kadena-tate /about 301
+/scheduling /contact 301
+/blog/* /journal#growth-musings 301
