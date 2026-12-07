@@ -12,3 +12,5 @@
 /author-kadena-tate /about 301
 /scheduling /contact 301
 /blog/* /journal#growth-musings 301
+/case-studies /testimonials 301
+/case-studies.html /testimonials 301
