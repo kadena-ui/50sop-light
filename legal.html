@@ -357,6 +357,20 @@ footer .logo { height: 64px; }
 .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.7s ease, transform 0.7s ease; }
 .fade-in.visible { opacity: 1; transform: translateY(0); }
 
+
+
+/* Who we are: the opening block under the hero (added December 8, 2026) */
+.legal-about { padding: 72px 56px; background: var(--white); border-bottom: 1px solid var(--border); }
+.legal-about-inner { max-width: 980px; margin: 0 auto; }
+.legal-about p { font-size: 17px; line-height: 1.75; max-width: 760px; margin-bottom: 18px; }
+.legal-offer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 56px; margin: 32px 0 36px; padding: 32px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.legal-offer-grid h3 { margin: 0 0 14px; }
+.legal-offer-grid ul { margin: 0; padding-left: 20px; }
+.legal-offer-grid li { margin-bottom: 8px; line-height: 1.6; }
+.legal-meta-item { min-width: 220px; max-width: 300px; }
+.legal-meta-item .value a, .legal-section a[href^="mailto:"], .legal-cta p a { color: inherit; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.legal-address { line-height: 1.7; }
+@media (max-width: 720px) { .legal-about { padding: 48px 24px; } .legal-offer-grid { grid-template-columns: 1fr; } }
 </style>
 <!-- search-pack:start -->
 <link rel="canonical" href="https://kadenatate.com/legal">
@@ -374,8 +388,37 @@ footer .logo { height: 64px; }
 <meta name="twitter:title" content="Legal | Kadena Tate">
 <meta name="twitter:description" content="Privacy Policy, Terms and Conditions, disclosures, and legal notices for 50 Shades of Paid and Kadena Tate.">
 <meta name="twitter:image" content="https://kadenatate.com/images/kadena-tate-desk-1.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://kadenatate.com/#website", "url": "https://kadenatate.com/", "name": "Kadena Tate", "publisher": {"@id": "https://kadenatate.com/#org"}, "inLanguage": "en-US"}, {"@type": "Organization", "@id": "https://kadenatate.com/#org", "name": "Kadena Tate International", "url": "https://kadenatate.com/", "logo": {"@type": "ImageObject", "url": "https://kadenatate.com/images/kadena-tate-logo.png"}, "founder": {"@id": "https://kadenatate.com/#kadena"}, "email": "support@kadenatate.com", "address": {"@type": "PostalAddress", "addressLocality": "Dallas", "addressRegion": "TX", "addressCountry": "US"}}, {"@type": "Person", "@id": "https://kadenatate.com/#kadena", "name": "Kadena Tate", "jobTitle": "Revenue Strategist", "url": "https://kadenatate.com/about", "image": "https://kadenatate.com/images/kadena-tate-portrait-full.jpg", "description": "Kadena Tate is a revenue strategist and USAF veteran who has advised founders since 2005.", "address": {"@type": "PostalAddress", "addressLocality": "Dallas", "addressRegion": "TX", "addressCountry": "US"}, "knowsAbout": ["Revenue strategy", "Business model design", "Subscription business models", "Founder dependency"], "worksFor": {"@id": "https://kadenatate.com/#org"}, "sameAs": ["https://www.linkedin.com/in/kadena/", "https://50shadesofpaid.com/"]}, {"@type": "WebPage", "@id": "https://kadenatate.com/legal#page", "url": "https://kadenatate.com/legal", "name": "Legal | Kadena Tate", "description": "Privacy Policy, Terms and Conditions, disclosures, and legal notices for 50 Shades of Paid and Kadena Tate.", "isPartOf": {"@id": "https://kadenatate.com/#website"}, "about": {"@id": "https://kadenatate.com/#kadena"}, "inLanguage": "en-US", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://kadenatate.com/images/kadena-tate-desk-1.jpg"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://kadenatate.com/"}, {"@type": "ListItem", "position": 2, "name": "Legal", "item": "https://kadenatate.com/legal"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://kadenatate.com/#website", "url": "https://kadenatate.com/", "name": "Kadena Tate", "publisher": {"@id": "https://kadenatate.com/#org"}, "inLanguage": "en-US"}, {"@type": "Organization", "@id": "https://kadenatate.com/#org", "name": "Kadena Tate International", "url": "https://kadenatate.com/", "logo": {"@type": "ImageObject", "url": "https://kadenatate.com/images/kadena-tate-logo.png"}, "founder": {"@id": "https://kadenatate.com/#kadena"}, "email": "support@50shadesofpaid.com", "address": {"@type": "PostalAddress", "addressLocality": "Dallas", "addressRegion": "TX", "addressCountry": "US"}}, {"@type": "Person", "@id": "https://kadenatate.com/#kadena", "name": "Kadena Tate", "jobTitle": "Revenue Strategist", "url": "https://kadenatate.com/about", "image": "https://kadenatate.com/images/kadena-tate-portrait-full.jpg", "description": "Kadena Tate is a revenue strategist and USAF veteran who has advised founders since 2005.", "address": {"@type": "PostalAddress", "addressLocality": "Dallas", "addressRegion": "TX", "addressCountry": "US"}, "knowsAbout": ["Revenue strategy", "Business model design", "Subscription business models", "Founder dependency"], "worksFor": {"@id": "https://kadenatate.com/#org"}, "sameAs": ["https://www.linkedin.com/in/kadena/", "https://50shadesofpaid.com/"]}, {"@type": "WebPage", "@id": "https://kadenatate.com/legal#page", "url": "https://kadenatate.com/legal", "name": "Legal | Kadena Tate", "description": "Privacy Policy, Terms and Conditions, disclosures, and legal notices for 50 Shades of Paid and Kadena Tate.", "isPartOf": {"@id": "https://kadenatate.com/#website"}, "about": {"@id": "https://kadenatate.com/#kadena"}, "inLanguage": "en-US", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://kadenatate.com/images/kadena-tate-desk-1.jpg"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://kadenatate.com/"}, {"@type": "ListItem", "position": 2, "name": "Legal", "item": "https://kadenatate.com/legal"}]}]}</script>
 <!-- search-pack:end -->
+<style id="site-footer-css">
+/* Site footer, December 8, 2026. Self-contained so it reads the same on every page. */
+footer.sitefoot{background:#F7F1E5;border-top:1px solid #DDD0B6;padding:0;margin:0;color:#101820;font-family:'Inter',Arial,sans-serif;text-align:left}
+.sitefoot .sf-wrap{max-width:1240px;margin:0 auto;padding:56px clamp(22px,5vw,72px) 40px}
+.sitefoot .sf-logo{display:inline-block;line-height:0}
+.sitefoot .sf-logo img{height:64px;width:auto;display:block}
+.sitefoot p{margin:0;font:400 16px/1.6 'Inter',Arial,sans-serif;color:#101820;max-width:none}
+.sitefoot .sf-brand{margin-top:22px;display:grid;gap:4px;max-width:900px}
+.sitefoot .sf-brand .sf-role{font-weight:600}
+.sitefoot a{color:#101820;text-decoration:none}
+.sitefoot a:hover,.sitefoot a:focus-visible{color:#795B23;text-decoration:underline;text-underline-offset:3px}
+.sitefoot .sf-cols{display:grid;grid-template-columns:1fr 1fr;gap:28px 48px;margin-top:36px}
+.sitefoot h2{margin:0 0 8px;padding:0;font:600 18px/1.3 'Inter',Arial,sans-serif;letter-spacing:0;text-transform:none;color:#101820}
+.sitefoot ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.sitefoot li{margin:0;padding:0;font:400 16px/1.6 'Inter',Arial,sans-serif}
+.sitefoot li::before{content:none}
+.sitefoot .sf-company{margin-top:32px}
+.sitefoot .sf-company a{border-bottom:1px dotted #795B23}
+.sitefoot .sf-company .sf-note{color:#56575D;margin-top:4px}
+.sitefoot .sf-social{border-top:1px solid #C9A457;margin-top:36px;padding-top:28px;display:flex;gap:18px}
+.sitefoot .sf-social a{display:inline-flex;width:28px;height:28px}
+.sitefoot .sf-social svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sitefoot .sf-legal{background:#0B1B31}
+.sitefoot .sf-legal .sf-wrap{padding-top:28px;padding-bottom:28px;display:grid;gap:10px}
+.sitefoot .sf-legal p,.sitefoot .sf-legal a{color:#F7F1E5;font-size:14.5px;line-height:1.6}
+.sitefoot .sf-legal a:hover,.sitefoot .sf-legal a:focus-visible{color:#C9A457}
+.sitefoot .sf-legal .sf-links span{padding:0 6px;color:#C9A457}
+@media(max-width:640px){.sitefoot .sf-cols{grid-template-columns:1fr}.sitefoot .sf-wrap{padding-top:44px}}
+</style>
 </head>
 <body>
 
@@ -393,21 +436,51 @@ footer .logo { height: 64px; }
   <div class="legal-hero-inner">
     <span class="eyebrow">Legal</span>
     <h1>The fine print, <em>in plain sight.</em></h1>
-    <p class="intro">This page covers the terms, policies, and disclosures that govern your use of 50shadesofpaid.com, kadenatate.com, and any products, programs, or services offered by 50 Shades of Paid International, LLC. Please read carefully before using the site or purchasing anything.</p>
+    <p class="intro">Good business begins with clarity. We believe you should understand who you are doing business with, how your information is handled, what you are purchasing, and what you can expect from us.</p>
     <div class="legal-meta">
       <div class="legal-meta-item">
         <div class="label">Effective Date</div>
-        <div class="value">April 19, 2026</div>
+        <div class="value">December 8, 2026</div>
       </div>
       <div class="legal-meta-item">
-        <div class="label">Entity</div>
-        <div class="value">50 Shades of Paid International, LLC</div>
+        <div class="label">Legal Entity</div>
+        <div class="value">50 Shades of Paid Intl LLC</div>
+      </div>
+      <div class="legal-meta-item">
+        <div class="label">Doing Business As</div>
+        <div class="value">Kadena Tate Intl</div>
+      </div>
+      <div class="legal-meta-item">
+        <div class="label">Founder</div>
+        <div class="value">Kadena Tate</div>
+      </div>
+      <div class="legal-meta-item">
+        <div class="label">Legal Business Address</div>
+        <div class="value">2917 Spartacus Drive, Grand Prairie, Texas 75052, United States</div>
       </div>
       <div class="legal-meta-item">
         <div class="label">Governing Law</div>
         <div class="value">State of Texas, United States</div>
       </div>
+      <div class="legal-meta-item">
+        <div class="label">Official Email Correspondence</div>
+        <div class="value"><a href="mailto:support@50shadesofpaid.com">support@50shadesofpaid.com</a></div>
+      </div>
     </div>
+  </div>
+</section>
+
+<!-- WHO WE ARE -->
+<section class="legal-about">
+  <div class="legal-about-inner">
+    <p>Kadena Tate is the founder of 50 Shades of Paid Intl LLC, doing business as Kadena Tate Intl.</p>
+    <p>Our company creates educational, professional development, and business growth experiences designed to support entrepreneurs, business owners, executives, leadership teams, and organizations.</p>
+    <div class="legal-offer-grid">
+      <div><h3>Online Experiences</h3><ul><li>Digital products and downloadable resources</li><li>Online courses and educational programs</li><li>Webinars and virtual workshops</li><li>Gamification and interactive learning experiences</li><li>Business diagnostics and assessments</li><li>Software, strategic decision tools, and digital platforms</li><li>Memberships and subscription-based experiences</li><li>Virtual coaching, consulting, and advisory services</li></ul></div>
+      <div><h3>In-Person Experiences</h3><ul><li>Executive and business coaching</li><li>Strategic consulting and advisory services</li><li>Keynote speaking</li><li>Corporate and organizational training</li><li>Workshops and facilitated learning experiences</li><li>Private and group professional development programs</li></ul></div>
+    </div>
+    <p>This page outlines the terms, policies, and disclosures governing your use of kadenatate.com, 50shadesofpaid.com, and the associated products, services, platforms, programs, and experiences we provide.</p>
+    <p>Please review this information before making a purchase, entering into an agreement, or participating in any of our experiences.</p>
   </div>
 </section>
 
@@ -418,7 +491,7 @@ footer .logo { height: 64px; }
     <div class="toc-grid">
       <a href="#privacy"><span class="toc-num">01</span> Privacy Policy</a>
       <a href="#terms"><span class="toc-num">02</span> Terms and Conditions</a>
-      <a href="#gdpr"><span class="toc-num">03</span> GDPR Rights and EU UK Notice</a>
+      <a href="#gdpr"><span class="toc-num">03</span> GDPR Rights and EU/UK Notice</a>
       <a href="#ccpa"><span class="toc-num">04</span> CCPA California Notice</a>
       <a href="#texas"><span class="toc-num">05</span> Texas TDPSA Disclosures</a>
       <a href="#cookies"><span class="toc-num">06</span> Cookie Policy</a>
@@ -434,376 +507,558 @@ footer .logo { height: 64px; }
 <section class="legal-body">
   <div class="legal-body-inner">
 
-    <!-- 01 PRIVACY POLICY -->
+    <!-- 01 -->
     <div class="legal-section" id="privacy">
       <span class="section-marker">Section 01</span>
       <h2>Privacy Policy</h2>
 
-      <p>50 Shades of Paid International, LLC (referred to as "we," "us," or "our") operates kadenatate.com and 50shadesofpaid.com (the "Site"). This Privacy Policy explains what personal information we collect, how we use and share it, and the rights you have regarding your information. By using the Site, you agree to the collection and use of information in accordance with this policy.</p>
+      <p>Your privacy matters to us. We recognize that engaging with our company may involve sharing personal, professional, financial, and business information. We take our responsibility to handle that information appropriately seriously.</p>
+      <p>50 Shades of Paid Intl LLC, doing business as Kadena Tate Intl, is referred to throughout this policy as “we,” “us,” “our,” or “the Company.”</p>
+      <p>This Privacy Policy applies to our websites, digital platforms, products, programs, professional services, and online and in-person experiences.</p>
 
       <h3>Information We Collect</h3>
-      <p>We collect two categories of information when you interact with the Site.</p>
-
+      <p>We may collect information when you visit our websites, purchase a product, register for an experience, complete an assessment, participate in a program, or otherwise communicate with us.</p>
       <h4>Information You Provide Directly</h4>
-      <p>This includes your first and last name, email address, shipping and billing address, phone number, payment details (processed by our payment providers, not stored on our servers), responses to diagnostic tools and intake forms, and anything you choose to share in a comment, testimonial, or direct message to us.</p>
-
+      <p>This may include:</p>
+      <ul>
+        <li>Your name and contact information</li>
+        <li>Billing and shipping information</li>
+        <li>Business and organizational information</li>
+        <li>Professional background and experience</li>
+        <li>Responses to assessments, questionnaires, and diagnostic tools</li>
+        <li>Business goals, challenges, and strategic priorities</li>
+        <li>Account registration information</li>
+        <li>Program applications and enrollment information</li>
+        <li>Communications, feedback, and testimonials</li>
+        <li>Information voluntarily shared during coaching, consulting, advisory, or training engagements</li>
+      </ul>
+      <p>Payment information is processed through our third-party payment providers.</p>
       <h4>Information Collected Automatically</h4>
-      <p>When you visit the Site, your browser automatically sends information we log, including IP address, browser type and version, operating system, referring URLs, pages viewed, time spent on pages, clicks, and general device information. We also use cookies and similar tracking technologies (see Section 06 below for details).</p>
+      <p>When you interact with our digital platforms, certain information may be collected automatically, including:</p>
+      <ul>
+        <li>IP address</li>
+        <li>Browser and device information</li>
+        <li>Operating system</li>
+        <li>Referring websites</li>
+        <li>Pages visited and time spent on those pages</li>
+        <li>Website interactions and navigation activity</li>
+        <li>Platform usage and learning activity</li>
+        <li>Cookies and similar tracking technologies</li>
+      </ul>
 
       <h3>How We Use Your Information</h3>
-      <p>We use the information we collect to:</p>
+      <p>We use information to:</p>
       <ul>
-        <li>Provide, operate, and maintain the Site and our services</li>
-        <li>Fulfill orders, deliver products, and provide customer support</li>
-        <li>Communicate with you about your account, purchases, and inquiries</li>
-        <li>Send marketing emails and newsletters (only if you have opted in)</li>
-        <li>Personalize your experience and improve the Site</li>
-        <li>Detect, prevent, and address fraud, security, and technical issues</li>
-        <li>Comply with legal obligations and enforce our terms</li>
+        <li>Deliver purchased products, services, and experiences</li>
+        <li>Manage accounts, memberships, and subscriptions</li>
+        <li>Personalize educational and professional development experiences</li>
+        <li>Process payments and transactions</li>
+        <li>Respond to inquiries and provide customer support</li>
+        <li>Administer assessments and business diagnostics</li>
+        <li>Improve our platforms, programs, and offerings</li>
+        <li>Communicate important account and service updates</li>
+        <li>Send marketing communications where permitted</li>
+        <li>Protect our systems and intellectual property</li>
+        <li>Prevent fraud, unauthorized access, and misuse</li>
+        <li>Fulfill contractual and legal obligations</li>
       </ul>
 
       <h3>How We Share Your Information</h3>
-      <p>We do not sell, rent, or trade your personal information. We share limited information only in these circumstances:</p>
-      <ul>
-        <li><strong>Service providers.</strong> Third-party vendors who perform services on our behalf (payment processing, email delivery, analytics, hosting, customer relationship management). These vendors are bound by contractual obligations to handle your data securely and only for the purposes we direct.</li>
-        <li><strong>Legal requirements.</strong> When required by law, subpoena, court order, or to protect the rights, property, or safety of our users, the public, or our business.</li>
-        <li><strong>Business transfers.</strong> If we are involved in a merger, acquisition, financing, or sale of all or part of our business, your information may be transferred as part of that transaction. You will be notified if ownership of your data changes.</li>
-        <li><strong>With your consent.</strong> Any other sharing requires your explicit permission.</li>
-      </ul>
+      <p>We do not sell, rent, or trade your personal information.</p>
+      <p>We may share limited information under the following circumstances:</p>
+      <p><strong>Service Providers.</strong> With trusted third-party providers that support payment processing, website hosting, email communications, analytics, software operations, and program delivery.</p>
+      <p><strong>Legal Requirements.</strong> When disclosure is required by applicable law, legal proceedings, regulatory authorities, or to protect the rights and safety of our company and others.</p>
+      <p><strong>Business Transfers.</strong> In connection with a merger, acquisition, restructuring, financing arrangement, or sale of all or part of our business.</p>
+      <p><strong>With Your Consent.</strong> When you have authorized us to share information for a specific purpose.</p>
+
+      <h3>Professional and Business Information</h3>
+      <p>Some of our experiences involve the discussion of confidential business matters, financial information, operational challenges, and strategic decisions.</p>
+      <p>We handle this information in accordance with applicable privacy obligations and any confidentiality provisions established in your individual engagement agreement.</p>
+      <p>Participants in group experiences should exercise discretion when sharing sensitive or proprietary information. While participants may be subject to confidentiality expectations or agreements, we cannot guarantee the conduct of other participants.</p>
 
       <h3>Data Retention</h3>
-      <p>We retain personal information for as long as your account is active, as needed to provide services, or as required to comply with legal obligations, resolve disputes, and enforce agreements. When information is no longer needed, we delete or anonymize it.</p>
+      <p>We retain information for as long as reasonably necessary to deliver our services, manage our business relationship, comply with legal obligations, resolve disputes, and enforce agreements.</p>
+      <p>When information is no longer required, we may securely delete or anonymize it, subject to applicable legal requirements.</p>
 
       <h3>Data Security</h3>
-      <p>We use commercially reasonable administrative, technical, and physical safeguards to protect your information, including encryption in transit, secure payment processing, and access controls. However, no method of transmission over the internet is 100 percent secure. You acknowledge and accept this inherent risk when using the Site.</p>
+      <p>We use commercially reasonable administrative, technical, and organizational safeguards to protect information against unauthorized access, disclosure, alteration, or loss.</p>
+      <p>However, no method of digital transmission or storage can guarantee absolute security.</p>
 
       <h3>Your Rights and Choices</h3>
-      <p>Regardless of where you live, you may contact us to request access to, correction of, or deletion of your personal information. You can also unsubscribe from marketing emails at any time using the unsubscribe link in any message or by contacting us directly. Residents of certain jurisdictions have additional rights described in Sections 03, 04, and 05 below.</p>
+      <p>Depending on your jurisdiction, you may have the right to access, correct, delete, or request information about the personal data we maintain.</p>
+      <p>You may also unsubscribe from marketing communications at any time using the unsubscribe link provided in our emails.</p>
+      <p>To submit a privacy-related request, contact <a href="mailto:support@50shadesofpaid.com">support@50shadesofpaid.com</a>.</p>
 
       <h3>Children Under 16</h3>
-      <p>The Site is not directed to children under 16. We do not knowingly collect personal information from anyone under 16. If you believe we have collected such information, please contact us and we will delete it promptly.</p>
+      <p>Our websites, products, and professional experiences are intended for adults and are not directed toward children under 16.</p>
+      <p>We do not knowingly collect personal information from children under 16. If you believe such information has been collected, please contact us.</p>
 
       <h3>International Users</h3>
-      <p>The Site is operated from the United States. If you access the Site from outside the United States, your information will be transferred to, stored, and processed in the United States, which may have different data protection laws than your country of residence.</p>
+      <p>Our company operates from the United States and may serve clients and organizations internationally.</p>
+      <p>Information collected through our platforms may be processed or stored in the United States or other jurisdictions where our service providers operate, subject to applicable data protection requirements.</p>
 
       <h3>Changes to This Policy</h3>
-      <p>We may update this Privacy Policy from time to time. The "Effective Date" at the top of this page reflects the most recent revision. Continued use of the Site after changes constitutes acceptance of the revised policy.</p>
+      <p>We may update this Privacy Policy to reflect changes in our business operations, technology, legal obligations, and service offerings.</p>
+      <p>The effective date at the top of this page reflects the most recent published revision.</p>
 
       <a href="#top" class="back-to-top">Back to top</a>
     </div>
 
-    <!-- 02 TERMS AND CONDITIONS -->
+    <!-- 02 -->
     <div class="legal-section" id="terms">
       <span class="section-marker">Section 02</span>
       <h2>Terms and Conditions</h2>
 
-      <p>These Terms and Conditions ("Terms") govern your access to and use of the Site, and any products, services, programs, masterminds, coaching, digital downloads, or community offered by 50 Shades of Paid International, LLC. By accessing the Site or purchasing anything from us, you agree to be bound by these Terms. If you disagree with any part, do not use the Site.</p>
+      <p>These Terms and Conditions govern your use of the websites, products, platforms, programs, services, and experiences offered by 50 Shades of Paid Intl LLC, doing business as Kadena Tate Intl.</p>
+      <p>By accessing our websites, purchasing our offerings, or participating in our experiences, you agree to the applicable terms presented to you.</p>
+      <p>Certain services may be governed by additional enrollment terms, licensing agreements, statements of work, or professional service agreements.</p>
+
+      <h3>Scope of Our Services</h3>
+      <p>Our company provides educational, strategic, consulting, advisory, technology-enabled, and professional development experiences through online, in-person, and hybrid formats.</p>
+      <p>These experiences may include self-directed learning, facilitated group experiences, private engagements, interactive learning environments, business assessments, software access, and organizational training.</p>
+      <p>Not every product or experience includes direct access to Kadena Tate.</p>
+      <p>The level of access, participation, support, and service delivery associated with each offering will be communicated in its description or accompanying agreement.</p>
 
       <h3>Intellectual Property</h3>
-      <p>All content on the Site, including but not limited to text, frameworks, methodologies (such as the 50 Shades of Paid framework), diagnostic tools, writing, graphics, logos, images, audio, video, software, and the selection and arrangement of these elements, is owned by us or our licensors and protected by United States and international copyright, trademark, and other intellectual property laws.</p>
-      <p>You may view and use content for personal, non-commercial purposes. You may not reproduce, distribute, modify, publicly display, sell, license, or create derivative works from any content without prior written permission, except as permitted under Sections 107 or 108 of the 1976 United States Copyright Act (fair use). Requests for permission can be sent to <a href="mailto:support@kadenatate.com">support@kadenatate.com</a>.</p>
+      <p>Unless otherwise indicated, all proprietary content and materials developed by or on behalf of the Company are owned by the Company or its applicable licensors.</p>
+      <p>This includes, but is not limited to:</p>
+      <ul>
+        <li>Business frameworks and methodologies</li>
+        <li>Diagnostic tools and assessments</li>
+        <li>Strategic decision-making systems</li>
+        <li>Software and digital platforms</li>
+        <li>Training materials and curricula</li>
+        <li>Presentations and workbooks</li>
+        <li>Written and recorded content</li>
+        <li>Templates and implementation resources</li>
+        <li>Interactive and gamified learning experiences</li>
+        <li>Proprietary research and educational materials</li>
+        <li>Brand names, logos, and visual identities</li>
+        <li>Audio, video, graphics, and other creative assets</li>
+      </ul>
+      <p>Purchasing access to a product, program, or experience does not transfer ownership of the underlying intellectual property.</p>
+      <p>Unless expressly authorized through a written licensing agreement or permitted by applicable law, you may not reproduce, redistribute, resell, publish, sublicense, commercially exploit, or create derivative products from our proprietary materials.</p>
+      <p>Requests concerning intellectual property, licensing, and commercial permissions should be directed to <a href="mailto:support@50shadesofpaid.com">support@50shadesofpaid.com</a>.</p>
 
       <h3>Use of Site Content</h3>
-      <p>All content on this Site is for informational and educational purposes only. We make no guarantees regarding the accuracy, completeness, or usefulness of any information. Your reliance on Site content is entirely at your own risk. Nothing on the Site constitutes legal, accounting, tax, medical, or other professional advice.</p>
+      <p>Information provided through our websites, platforms, and experiences is intended for educational, informational, and strategic purposes.</p>
+      <p>You are responsible for evaluating the suitability of any information, recommendation, strategy, or resource for your individual or organizational circumstances.</p>
+      <p>Nothing provided through our general educational offerings constitutes legal, tax, accounting, medical, or regulated financial advice.</p>
 
       <h3>User-Generated Content</h3>
-      <p>If you post comments, reviews, testimonials, or other content on the Site or on our social media accounts, you retain ownership of that content but grant us a worldwide, non-exclusive, royalty-free, perpetual license to use, reproduce, display, and distribute it in connection with our business. You are solely responsible for content you submit and represent that you have the right to share it. We reserve the right to remove any content we determine is unlawful, offensive, or in violation of these Terms.</p>
+      <p>You retain ownership of original content you submit through publicly accessible features of our websites, platforms, or communities.</p>
+      <p>By submitting content for public display, you grant us permission to display and distribute that content as reasonably necessary to operate the relevant platform or community.</p>
+      <p>Private client information, confidential business documents, and nonpublic communications are not treated as public user-generated content.</p>
+      <p>We reserve the right to remove content that violates these Terms or infringes upon the rights of others.</p>
 
       <h3>Purchases</h3>
-      <p>When you purchase products or services, you agree to provide accurate, current, and complete information and to pay all fees associated with your order. All prices are in United States dollars unless stated otherwise. We reserve the right to refuse or cancel any order at our discretion, including in cases of suspected fraud or pricing errors.</p>
+      <p>When purchasing a product, service, or experience, you agree to provide accurate and complete information and pay the fees associated with your purchase.</p>
+      <p>Unless otherwise indicated, prices are stated in United States dollars.</p>
+      <p>The specific deliverables, access period, payment schedule, participation requirements, and applicable cancellation or refund terms will be communicated at the time of purchase or through your engagement agreement.</p>
+
+      <h3>Memberships and Subscriptions</h3>
+      <p>Certain products and platforms may be offered on a recurring-payment basis.</p>
+      <p>Where automatic renewal applies, the renewal frequency, associated charges, and cancellation procedures will be disclosed before enrollment.</p>
+      <p>You are responsible for reviewing the subscription terms associated with your purchase.</p>
+      <p>Cancellation, renewal, and continued access will be managed according to the terms communicated at enrollment and applicable law.</p>
+
+      <h3>Coaching, Consulting, and Advisory Relationships</h3>
+      <p>Our professional services are designed to support informed decision-making, business development, strategic planning, and professional growth.</p>
+      <p>We may provide observations, frameworks, recommendations, resources, and strategic guidance.</p>
+      <p>You retain responsibility for your decisions, implementation, business operations, and outcomes.</p>
+      <p>Participation in an engagement does not establish an employment relationship, partnership, joint venture, or fiduciary relationship unless expressly established through a separate written agreement.</p>
+
+      <h3>Speaking and Organizational Training</h3>
+      <p>Keynote speaking, corporate training, facilitated workshops, and other organizational engagements may be governed by individual agreements.</p>
+      <p>These agreements may address:</p>
+      <ul>
+        <li>Scope and objectives</li>
+        <li>Engagement dates and locations</li>
+        <li>Professional fees</li>
+        <li>Travel and accommodation arrangements</li>
+        <li>Recording and distribution permissions</li>
+        <li>Intellectual property and licensing</li>
+        <li>Cancellation and rescheduling</li>
+        <li>Organizational responsibilities</li>
+      </ul>
+      <p>The applicable signed agreement governs the specific engagement.</p>
+
+      <h3>Recordings and Photography</h3>
+      <p>Certain online and in-person experiences may involve audio recordings, video recordings, photography, or related documentation.</p>
+      <p>Where applicable, participants will be informed of recording practices and any relevant permissions.</p>
+      <p>We will obtain authorization where required before using identifiable client information, testimonials, or recordings for promotional purposes.</p>
+      <p>Participants may not record, reproduce, or redistribute proprietary presentations or confidential discussions without appropriate authorization.</p>
 
       <h3>Account Security</h3>
-      <p>If you create an account on the Site, you are responsible for maintaining the confidentiality of your login credentials and for all activity under your account. Notify us immediately if you suspect unauthorized access.</p>
+      <p>If you create an account on one of our platforms, you are responsible for maintaining the confidentiality of your login credentials and notifying us of suspected unauthorized access.</p>
+      <p>Individual accounts may not be shared, transferred, or resold unless expressly permitted under the applicable license.</p>
 
       <h3>Prohibited Conduct</h3>
       <p>You agree not to:</p>
       <ul>
-        <li>Use the Site for any unlawful purpose or in violation of these Terms</li>
-        <li>Attempt to gain unauthorized access to any portion of the Site or related systems</li>
-        <li>Interfere with or disrupt the Site, servers, or networks connected to the Site</li>
-        <li>Use automated scraping, data mining, or similar extraction tools without permission</li>
-        <li>Impersonate any person or entity or misrepresent your affiliation with any person or entity</li>
-        <li>Upload viruses, malware, or any harmful code</li>
+        <li>Use our websites or services for unlawful purposes</li>
+        <li>Access systems or accounts without authorization</li>
+        <li>Disrupt the operation or security of our platforms</li>
+        <li>Misrepresent your identity or professional affiliation</li>
+        <li>Harass or engage in abusive conduct toward other participants</li>
+        <li>Extract proprietary content through unauthorized automated methods</li>
+        <li>Upload malicious software or harmful code</li>
+        <li>Reproduce or distribute protected intellectual property without permission</li>
+        <li>Misrepresent your authorization to teach, license, or commercially distribute our proprietary materials</li>
       </ul>
 
       <h3>Termination</h3>
-      <p>We may suspend or terminate your access to the Site or any program at any time, with or without notice, if we believe you have violated these Terms or engaged in harmful conduct. Upon termination, your right to use the Site ceases immediately.</p>
+      <p>We reserve the right to suspend or terminate access to our websites, platforms, or experiences when reasonably necessary to address violations of these Terms, security concerns, unlawful activity, or harmful conduct.</p>
+      <p>Any applicable payment, refund, or continuing contractual obligations will be governed by the relevant agreement and applicable law.</p>
 
       <h3>Warranty Disclaimer</h3>
-      <p>The Site and all content are provided "as is" and "as available" without warranties of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, non-infringement, or uninterrupted service. We do not warrant that the Site will be error-free or that defects will be corrected.</p>
+      <p>To the extent permitted by law, our websites, digital platforms, educational materials, and general resources are provided on an “as available” and “as is” basis.</p>
+      <p>We do not guarantee uninterrupted availability, error-free operation, or suitability for every individual or organization.</p>
+      <p>This provision does not eliminate any express obligations established in a separate written agreement or rights that cannot lawfully be waived.</p>
 
       <h3>Limitation of Liability</h3>
-      <p>To the fullest extent permitted by law, in no event will we, our affiliates, officers, employees, agents, or licensors be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of or inability to use the Site or any products, including but not limited to lost profits, lost revenue, lost data, or business interruption, even if advised of the possibility of such damages. Our total cumulative liability to you for any claim will not exceed the amount you paid us in the 12 months preceding the claim, or 100 United States dollars, whichever is greater.</p>
+      <p>To the fullest extent permitted by applicable law, the Company and its officers, employees, contractors, affiliates, agents, and licensors shall not be liable for indirect, incidental, special, consequential, or punitive damages arising from the use of our websites, products, platforms, or experiences.</p>
+      <p>This may include loss of revenue, profits, business opportunities, data, or business interruption.</p>
+      <p>Unless otherwise provided in a signed agreement, our aggregate liability for a claim shall not exceed the greater of the amount paid to us during the 12 months preceding the claim or $100 USD, except where such limitation is prohibited by law.</p>
 
       <h3>Indemnification</h3>
-      <p>You agree to indemnify, defend, and hold harmless 50 Shades of Paid International, LLC and its officers, employees, and agents from any claim, liability, loss, or expense (including reasonable attorney fees) arising from your violation of these Terms, misuse of the Site, or infringement of any third-party rights.</p>
+      <p>To the extent permitted by law, you agree to indemnify and hold harmless the Company and its applicable representatives from claims, losses, or expenses arising from your unlawful conduct, material violation of these Terms, or infringement of third-party rights.</p>
 
-      <h3>Third-Party Links</h3>
-      <p>The Site may contain links to third-party websites. We do not control and are not responsible for the content, privacy practices, or availability of third-party sites. Accessing them is at your own risk.</p>
+      <h3>Third-Party Links and Services</h3>
+      <p>Our websites and experiences may reference or integrate third-party websites, software, products, and professional resources.</p>
+      <p>These third parties operate independently and may maintain their own terms, privacy policies, and commercial arrangements.</p>
 
       <h3>Governing Law and Dispute Resolution</h3>
-      <p>These Terms are governed by the laws of the State of Texas, United States, without regard to conflict of law principles. Any dispute arising out of or relating to these Terms or the Site will be resolved exclusively in the state or federal courts located in Dallas County, Texas, and you consent to the personal jurisdiction of those courts.</p>
+      <p>These Terms are governed by the laws of the State of Texas, United States, subject to applicable mandatory legal protections.</p>
+      <p>Unless otherwise required by law or established in a signed agreement, disputes shall be subject to the jurisdiction of the appropriate state or federal courts located in Dallas County, Texas.</p>
 
       <h3>Severability</h3>
-      <p>If any provision of these Terms is held invalid or unenforceable, the remaining provisions remain in full force and effect.</p>
+      <p>If any provision of these Terms is determined to be invalid or unenforceable, the remaining provisions will continue in effect to the extent permitted by law.</p>
 
       <h3>Changes to These Terms</h3>
-      <p>We may revise these Terms from time to time. The "Effective Date" at the top of this page reflects the most recent version. Continued use of the Site after changes means you accept the revised Terms.</p>
+      <p>We may revise these Terms periodically.</p>
+      <p>Material changes will be communicated where required, and existing contractual obligations will remain subject to the applicable agreements and legal requirements.</p>
 
       <a href="#top" class="back-to-top">Back to top</a>
     </div>
 
-    <!-- 03 GDPR -->
+    <!-- 03 -->
     <div class="legal-section" id="gdpr">
       <span class="section-marker">Section 03</span>
       <h2>GDPR Rights (EU and UK Residents)</h2>
 
-      <p>If you are located in the European Economic Area (EEA), the United Kingdom, or Switzerland, the General Data Protection Regulation (GDPR) and the UK GDPR grant you specific rights regarding your personal data. This section explains those rights and how to exercise them.</p>
+      <p>If you reside in the European Economic Area, the United Kingdom, or Switzerland, applicable data protection laws may provide you with additional rights regarding your personal information.</p>
 
       <h3>Legal Basis for Processing</h3>
-      <p>We process your personal data on one or more of the following legal bases:</p>
-      <ul>
-        <li><strong>Consent.</strong> When you opt in to our email list or agree to specific processing activities</li>
-        <li><strong>Contract.</strong> To fulfill orders and deliver products or services you have purchased</li>
-        <li><strong>Legitimate interests.</strong> To operate and improve the Site, prevent fraud, and communicate about services (where your rights do not override our interests)</li>
-        <li><strong>Legal obligation.</strong> When required by law, such as tax or accounting records</li>
-      </ul>
+      <p>Where applicable, we process personal information on one or more of the following legal bases:</p>
+      <p><strong>Consent.</strong> When you authorize specific uses of your information.</p>
+      <p><strong>Contractual Necessity.</strong> When processing is necessary to fulfill an agreement or deliver purchased products and services.</p>
+      <p><strong>Legitimate Interests.</strong> When processing supports legitimate business operations, security, service improvement, or other permitted purposes without overriding your applicable rights.</p>
+      <p><strong>Legal Obligations.</strong> When processing is required by applicable laws or regulations.</p>
 
       <h3>Your GDPR Rights</h3>
-      <p>You have the right to:</p>
+      <p>Depending on applicable law, you may have the right to:</p>
       <ul>
-        <li><strong>Access.</strong> Request a copy of the personal data we hold about you</li>
-        <li><strong>Rectification.</strong> Request correction of inaccurate or incomplete data</li>
-        <li><strong>Erasure.</strong> Request deletion of your personal data (the "right to be forgotten")</li>
-        <li><strong>Restriction.</strong> Request that we limit how we process your data</li>
-        <li><strong>Data portability.</strong> Receive your data in a structured, commonly used, machine-readable format</li>
-        <li><strong>Objection.</strong> Object to processing based on legitimate interests, including for direct marketing</li>
-        <li><strong>Withdraw consent.</strong> Withdraw previously given consent at any time, without affecting prior processing</li>
-        <li><strong>Lodge a complaint.</strong> File a complaint with your local supervisory authority (such as the Information Commissioner's Office in the UK)</li>
+        <li>Access your personal information</li>
+        <li>Correct inaccurate or incomplete information</li>
+        <li>Request deletion of personal information</li>
+        <li>Restrict certain processing activities</li>
+        <li>Request data portability</li>
+        <li>Object to certain uses of your information</li>
+        <li>Withdraw consent</li>
+        <li>Lodge a complaint with the relevant data protection authority</li>
       </ul>
 
       <h3>How to Exercise Your Rights</h3>
-      <p>To exercise any of these rights, contact us at <a href="mailto:support@kadenatate.com">support@kadenatate.com</a> with "GDPR Request" in the subject line. We will respond within 30 days, as required by law. We may need to verify your identity before fulfilling the request.</p>
+      <p>Email <a href="mailto:support@50shadesofpaid.com">support@50shadesofpaid.com</a> with the subject line “GDPR Request.”</p>
+      <p>We may request additional information to verify your identity and will respond within the applicable statutory timeframe, generally within one month where the GDPR applies.</p>
 
       <h3>International Data Transfers</h3>
-      <p>When we transfer personal data from the EEA, UK, or Switzerland to the United States, we rely on appropriate safeguards such as Standard Contractual Clauses approved by the European Commission or other legally recognized transfer mechanisms.</p>
+      <p>Where personal information is transferred internationally, we will use applicable lawful transfer mechanisms and safeguards as required.</p>
 
       <h3>Data Protection Contact</h3>
-      <p>For GDPR-related inquiries, contact: <a href="mailto:support@kadenatate.com">support@kadenatate.com</a>.</p>
+      <p>All data protection inquiries should be directed to <a href="mailto:support@50shadesofpaid.com">support@50shadesofpaid.com</a>.</p>
 
       <a href="#top" class="back-to-top">Back to top</a>
     </div>
 
-    <!-- 04 CCPA -->
+    <!-- 04 -->
     <div class="legal-section" id="ccpa">
       <span class="section-marker">Section 04</span>
       <h2>CCPA Notice (California Residents)</h2>
 
-      <p>If you are a California resident, the California Consumer Privacy Act (CCPA), as amended by the California Privacy Rights Act (CPRA), gives you specific rights regarding your personal information. This section supplements our Privacy Policy with CCPA-specific disclosures.</p>
+      <p>Where applicable, the California Consumer Privacy Act, as amended by the California Privacy Rights Act, provides California residents with specific rights concerning their personal information.</p>
+      <p>This notice supplements our general Privacy Policy.</p>
 
       <h3>Categories of Personal Information Collected</h3>
-      <p>In the past 12 months, we may have collected the following categories of personal information:</p>
+      <p>Depending on your interactions with our company, we may collect:</p>
       <ul>
-        <li>Identifiers (name, email address, IP address, account credentials)</li>
-        <li>Customer records (billing information, contact details)</li>
-        <li>Commercial information (purchase history, products viewed)</li>
-        <li>Internet activity (browsing behavior, interaction with the Site)</li>
-        <li>Geolocation data (approximate location from IP address)</li>
-        <li>Inferences drawn from any of the above (preferences, interests)</li>
+        <li>Personal and account identifiers</li>
+        <li>Customer and transaction records</li>
+        <li>Commercial and purchase information</li>
+        <li>Professional and business information</li>
+        <li>Internet and platform activity</li>
+        <li>Approximate location information</li>
+        <li>Preferences and interests inferred from interactions</li>
       </ul>
 
       <h3>Your CCPA Rights</h3>
-      <p>As a California resident, you have the right to:</p>
+      <p>Where applicable, you may have the right to:</p>
       <ul>
-        <li><strong>Know.</strong> Request disclosure of the categories and specific pieces of personal information we have collected about you</li>
-        <li><strong>Delete.</strong> Request deletion of your personal information, subject to certain exceptions</li>
-        <li><strong>Correct.</strong> Request correction of inaccurate personal information</li>
-        <li><strong>Opt out of sale or sharing.</strong> Direct us not to sell or share your personal information (we do not sell personal information)</li>
-        <li><strong>Limit use of sensitive information.</strong> Limit the use or disclosure of sensitive personal information</li>
-        <li><strong>Non-discrimination.</strong> Not be discriminated against for exercising your CCPA rights</li>
+        <li>Know what personal information is collected and disclosed</li>
+        <li>Access personal information</li>
+        <li>Request deletion</li>
+        <li>Correct inaccurate information</li>
+        <li>Opt out of the sale or sharing of personal information</li>
+        <li>Limit certain uses of sensitive personal information</li>
+        <li>Exercise your rights without unlawful discrimination</li>
       </ul>
 
       <h3>Do Not Sell or Share</h3>
-      <p>We do not sell your personal information for money. We do not share personal information for cross-context behavioral advertising. If this changes, we will update this notice and provide an opt-out mechanism.</p>
+      <p>We do not sell personal information for monetary consideration or share personal information for cross-context behavioral advertising.</p>
+      <p>Should our practices change, we will update this notice and provide applicable privacy controls.</p>
 
       <h3>How to Submit a Request</h3>
-      <p>To exercise your CCPA rights, email <a href="mailto:support@kadenatate.com">support@kadenatate.com</a> with "CCPA Request" in the subject line. We will verify your identity and respond within 45 days as required by law. Authorized agents may submit requests on your behalf with proper documentation.</p>
+      <p>Email <a href="mailto:support@50shadesofpaid.com">support@50shadesofpaid.com</a> with the subject line “CCPA Request.”</p>
+      <p>We may verify your identity before fulfilling your request and will respond within the timeframe required by applicable law.</p>
+      <p>Authorized agents may submit requests on your behalf where permitted.</p>
 
       <a href="#top" class="back-to-top">Back to top</a>
     </div>
 
-    <!-- 05 TEXAS -->
+    <!-- 05 -->
     <div class="legal-section" id="texas">
       <span class="section-marker">Section 05</span>
       <h2>Texas TDPSA Disclosures</h2>
 
-      <p>The Texas Data Privacy and Security Act (TDPSA) took effect July 1, 2024. If you are a Texas resident, this section explains the additional rights and disclosures that apply to you.</p>
+      <p>The Texas Data Privacy and Security Act establishes certain protections for Texas consumers.</p>
+      <p>Where the Act applies to our activities, eligible Texas residents may exercise the following rights.</p>
 
       <h3>Your Texas Privacy Rights</h3>
-      <p>As a Texas resident, you have the right to:</p>
+      <p>You may have the right to:</p>
       <ul>
-        <li>Confirm whether we are processing your personal data and access that data</li>
-        <li>Correct inaccuracies in your personal data</li>
-        <li>Delete personal data we have collected from or about you</li>
-        <li>Obtain a copy of your personal data in a portable format</li>
-        <li>Opt out of the processing of personal data for purposes of targeted advertising, the sale of personal data, or profiling that produces legal or similarly significant effects</li>
+        <li>Confirm whether we process your personal information</li>
+        <li>Access your personal information</li>
+        <li>Correct inaccuracies</li>
+        <li>Request deletion</li>
+        <li>Obtain a portable copy of eligible information</li>
+        <li>Opt out of applicable targeted advertising, data sales, or qualifying profiling activities</li>
       </ul>
 
       <h3>Processing of Sensitive Data</h3>
-      <p>We do not process "sensitive data" as defined by the TDPSA (such as racial or ethnic origin, religious beliefs, health information, biometric data, or precise geolocation) without your consent.</p>
+      <p>Where applicable, we will obtain appropriate consent before processing sensitive personal information as defined by law.</p>
 
       <h3>Sale of Personal Data</h3>
-      <p>We do not sell personal data for monetary consideration. If our practices change, we will notify Texas residents and provide a clear opt-out.</p>
+      <p>We do not sell personal information for monetary consideration.</p>
 
       <h3>Targeted Advertising</h3>
-      <p>We do not engage in targeted advertising that requires opt-out under the TDPSA. If this changes, we will disclose the activity and provide an opt-out mechanism.</p>
+      <p>We do not engage in targeted advertising requiring an opt-out under the Texas Data Privacy and Security Act.</p>
+      <p>If these practices change, we will provide applicable notices and privacy controls.</p>
 
       <h3>Appeals</h3>
-      <p>If we decline to take action on your request, you may appeal within a reasonable period. We will respond to appeals within 60 days. If your appeal is denied, you may contact the Texas Attorney General to submit a complaint.</p>
+      <p>If we decline an applicable privacy request, you may submit an appeal.</p>
+      <p>Where the Act applies, we will respond to appeals within 60 days.</p>
+      <p>If an appeal is denied, we will provide information concerning how to contact the Texas Attorney General.</p>
 
       <h3>How to Submit a Request</h3>
-      <p>Texas residents can submit privacy requests to <a href="mailto:support@kadenatate.com">support@kadenatate.com</a> with "Texas Privacy Request" in the subject line. We will respond within 45 days.</p>
+      <p>Email <a href="mailto:support@50shadesofpaid.com">support@50shadesofpaid.com</a> with the subject line “Texas Privacy Request.”</p>
+      <p>Where applicable, we will respond within 45 days, subject to legally permitted extensions.</p>
 
       <a href="#top" class="back-to-top">Back to top</a>
     </div>
 
-    <!-- 06 COOKIES -->
+    <!-- 06 -->
     <div class="legal-section" id="cookies">
       <span class="section-marker">Section 06</span>
       <h2>Cookie Policy</h2>
 
-      <p>The Site uses cookies and similar tracking technologies to improve your experience, analyze traffic, and support certain functions. This section explains what cookies are, how we use them, and how you can manage them.</p>
+      <p>Our websites and digital platforms may use cookies and similar technologies to support functionality, security, personalization, and performance measurement.</p>
 
       <h3>What Cookies Are</h3>
-      <p>Cookies are small text files stored on your device when you visit a website. They allow the site to remember information about your visit, such as preferences and pages viewed.</p>
+      <p>Cookies are small files stored on your device when you visit a website.</p>
+      <p>They may help websites remember your preferences, maintain secure sessions, and understand how visitors interact with digital content.</p>
 
       <h3>Types of Cookies We Use</h3>
-      <ul>
-        <li><strong>Strictly necessary cookies.</strong> Required for the Site to function, including session management and security</li>
-        <li><strong>Performance and analytics cookies.</strong> Help us understand how visitors use the Site so we can improve it (such as Google Analytics)</li>
-        <li><strong>Functional cookies.</strong> Remember your preferences and settings</li>
-        <li><strong>Marketing cookies.</strong> Used (with your consent where required) to show relevant content or measure email and ad campaign effectiveness</li>
-      </ul>
+      <p><strong>Essential Cookies.</strong> Support website functionality, authentication, account security, and transaction processing.</p>
+      <p><strong>Performance and Analytics Cookies.</strong> Help us understand how visitors use our websites and identify opportunities for improvement.</p>
+      <p><strong>Functional Cookies.</strong> Remember preferences and settings to improve your experience.</p>
+      <p><strong>Marketing Cookies.</strong> May support permitted marketing communications and campaign measurement, subject to applicable consent requirements.</p>
 
       <h3>Third-Party Cookies</h3>
-      <p>Some cookies are placed by third-party services we use, including Google Analytics, our email service provider, and our payment processor. These third parties have their own privacy policies that govern their cookie use.</p>
+      <p>Some technologies may be provided by third-party payment processors, analytics providers, software platforms, email service providers, or other technology partners.</p>
+      <p>These providers may maintain separate privacy and cookie policies.</p>
 
       <h3>Managing Cookies</h3>
-      <p>You can control cookies through your browser settings. Most browsers let you refuse cookies, delete existing cookies, or notify you when a cookie is being set. Disabling cookies may affect Site functionality. For more information on managing cookies, visit your browser's help section.</p>
+      <p>You may manage cookies through available website privacy controls and your browser settings.</p>
+      <p>Disabling certain cookies may affect website functionality or your ability to access particular features.</p>
+      <p>Where required by applicable law, we will provide appropriate consent and preference-management mechanisms.</p>
 
       <a href="#top" class="back-to-top">Back to top</a>
     </div>
 
-    <!-- 07 EARNINGS -->
+    <!-- 07 -->
     <div class="legal-section" id="earnings">
       <span class="section-marker">Section 07</span>
       <h2>Earnings and Results Disclaimer</h2>
 
       <div class="callout">
         <h4>Important</h4>
-        <p>Any income or revenue examples, case studies, or testimonials shared on this Site represent the experience of specific individuals and are not guarantees of future results. Your results will depend on many factors, including your effort, skill, market conditions, business model, and circumstances beyond anyone's control.</p>
+        <p>Our work is designed to expand your understanding of business growth, revenue strategy, leadership, and strategic decision-making. It is not a promise of income, profitability, or financial success.</p>
       </div>
 
       <h3>No Guarantee of Income</h3>
-      <p>50 Shades of Paid International, LLC and Kadena Tate make no representations, warranties, or guarantees of any specific financial outcome from the use of any framework, diagnostic tool, program, mastermind, course, or advisory service offered on this Site. The 50 Shades of Paid framework is an educational and strategic resource, not a promise of income.</p>
+      <p>50 Shades of Paid Intl LLC and its founder, Kadena Tate, make no guarantees regarding specific financial, operational, professional, or business outcomes resulting from participation in our experiences.</p>
+      <p>Our frameworks, programs, software, strategic resources, and professional services are designed to support informed decisions.</p>
+      <p>They do not eliminate the inherent risks associated with business ownership.</p>
 
       <h3>Individual Results Vary</h3>
-      <p>Testimonials, case studies, and success stories on this Site represent exceptional outcomes and should not be interpreted as typical. Most individuals who purchase any business education or strategic advisory will not achieve the same results, and some may experience no change at all. Business success requires sustained effort, sound judgment, favorable conditions, and many factors we cannot predict or control.</p>
+      <p>Testimonials, case studies, revenue examples, and client success stories reflect particular circumstances and individual experiences.</p>
+      <p>They should not be interpreted as a guarantee that you will achieve identical or similar outcomes.</p>
+      <p>Results depend on numerous factors, including:</p>
+      <ul>
+        <li>Business maturity</li>
+        <li>Available resources</li>
+        <li>Market conditions</li>
+        <li>Leadership capabilities</li>
+        <li>Operational capacity</li>
+        <li>Quality of implementation</li>
+        <li>Financial circumstances</li>
+        <li>Timing</li>
+        <li>Customer demand</li>
+        <li>Factors outside our control</li>
+      </ul>
 
-      <h3>Business Risk</h3>
-      <p>All business activities involve risk, including the risk of financial loss. You are solely responsible for evaluating the suitability of any strategy, offer, or decision for your specific situation. You should consult qualified professionals (accountants, attorneys, financial advisors) before making significant business or financial decisions.</p>
+      <h3>Business Risk and Decision Ownership</h3>
+      <p>Every business decision carries a degree of risk.</p>
+      <p>You are responsible for evaluating recommendations, determining their suitability, and deciding whether and how to implement them.</p>
+      <p>Our role is to provide strategic perspective, education, tools, and professional guidance. Your business decisions and their consequences remain your responsibility.</p>
 
       <h3>Not Legal, Tax, or Financial Advice</h3>
-      <p>Nothing on this Site constitutes legal, tax, accounting, investment, or financial advice. The content is general in nature and does not take into account your specific circumstances. Always seek the advice of a qualified licensed professional before making decisions based on anything you read, hear, or purchase from us.</p>
+      <p>Our general educational materials and business growth experiences are not substitutes for individualized legal, tax, accounting, investment, medical, or other regulated professional advice.</p>
+      <p>We encourage you to consult appropriately qualified professionals when making decisions requiring specialized expertise.</p>
 
       <a href="#top" class="back-to-top">Back to top</a>
     </div>
 
-    <!-- 08 AFFILIATE -->
+    <!-- 08 -->
     <div class="legal-section" id="affiliate">
       <span class="section-marker">Section 08</span>
       <h2>Affiliate Disclosure</h2>
 
-      <p>This Site may contain affiliate links to products, services, or tools offered by third parties. If you click an affiliate link and make a purchase, we may receive a commission at no additional cost to you.</p>
+      <p>From time to time, we may recommend third-party products, software, services, books, resources, or professional experiences.</p>
+      <p>Some recommendations may include affiliate links or other commercial relationships through which we receive compensation.</p>
 
       <h3>Our Editorial Standards</h3>
-      <p>We only recommend products, services, or tools we have personally used, reviewed, or genuinely believe will benefit our audience. Affiliate commissions do not influence our editorial opinions. Whenever you encounter an affiliate relationship, we aim to be transparent about it either inline or in the applicable page footer.</p>
+      <p>Our recommendations are informed by our professional experience, research, evaluation, or belief that a resource may provide value to our audience.</p>
+      <p>We aim to distinguish independent editorial recommendations from compensated commercial relationships.</p>
 
       <h3>FTC Compliance</h3>
-      <p>This disclosure is provided in compliance with the Federal Trade Commission (FTC) guidelines concerning endorsements and testimonials in advertising, specifically 16 CFR Part 255.</p>
+      <p>If we receive compensation, commissions, complimentary access, or other material benefits associated with a recommendation, we will disclose that relationship where required, including under applicable Federal Trade Commission endorsement and testimonial guidelines (16 CFR Part 255).</p>
+      <p>Affiliate relationships do not necessarily increase the amount you pay for a product or service.</p>
 
-      <h3>Third-Party Products</h3>
-      <p>We are not responsible for the quality, delivery, customer service, or practices of third-party merchants. Your purchase from an affiliate partner is governed by that merchant's terms and policies, not ours.</p>
+      <h3>Third-Party Products and Services</h3>
+      <p>Products and services purchased from third-party providers are governed by those providers’ terms, policies, and commercial arrangements.</p>
+      <p>We are not responsible for their independent business practices, product performance, customer service, or fulfillment.</p>
 
       <a href="#top" class="back-to-top">Back to top</a>
     </div>
 
-    <!-- 09 REFUND -->
+    <!-- 09 -->
     <div class="legal-section" id="refund">
       <span class="section-marker">Section 09</span>
       <h2>Refund and Return Policy</h2>
 
-      <p>Our refund policy depends on the type of product or service purchased. Please review the specific terms at checkout before completing your order. If the product or service page does not specify different terms, the policies below apply.</p>
+      <p>We offer different types of educational, strategic, digital, and professional experiences.</p>
+      <p>Because these offerings differ in their delivery, access, preparation, and commitment requirements, refund and cancellation terms may vary.</p>
+      <p>Please review the applicable terms before purchasing.</p>
+      <p>Where a specific product, program, or engagement agreement establishes different terms, those terms will apply, subject to applicable law.</p>
 
       <h3>Digital Products and Downloads</h3>
-      <p>Due to the immediate delivery and intellectual property nature of digital products (including ebooks, canvases, templates, and downloadable resources), all sales are final and non-refundable once access has been delivered. Please review product descriptions carefully before purchasing.</p>
+      <p>Digital products may include ebooks, templates, workbooks, prompt collections, downloadable resources, and proprietary educational materials.</p>
+      <p>Due to the immediate delivery and intellectual property nature of these products, purchases are generally final and non-refundable once access has been delivered, except where required by law or expressly stated otherwise.</p>
 
       <h3>Online Courses and Programs</h3>
-      <p>Refunds for self-paced courses may be requested within 7 days of purchase, provided you have completed no more than 20 percent of the course content. After this window or threshold, no refunds will be issued. Refund eligibility is assessed based on platform activity records.</p>
+      <p>Unless otherwise stated, refund requests for eligible self-paced online courses may be submitted within seven days of purchase, provided no more than 20 percent of the course content has been completed.</p>
+      <p>After this period or completion threshold, purchases are non-refundable, except where required by law.</p>
+      <p>Eligibility may be assessed using available platform activity records.</p>
+
+      <h3>Webinars and Virtual Workshops</h3>
+      <p>Registration fees for webinars, virtual workshops, and other scheduled online learning experiences are subject to the terms communicated at registration.</p>
+      <p>Where recordings or supplementary resources are included, access will be governed by the applicable offering terms.</p>
+
+      <h3>Gamification and Interactive Learning Experiences</h3>
+      <p>Digital learning experiences, simulations, assessments, and gamified platforms may involve immediate access to proprietary technology and educational content.</p>
+      <p>Refund eligibility, access periods, participation requirements, and licensing restrictions will be communicated at the time of purchase or enrollment.</p>
+
+      <h3>Memberships and Subscriptions</h3>
+      <p>Membership and subscription charges are governed by the terms disclosed at enrollment, including applicable renewal, cancellation, and refund provisions.</p>
 
       <h3>Masterminds and Group Programs</h3>
-      <p>Masterminds, group coaching, and cohort-based programs have specific enrollment terms set at the time of purchase. These programs are typically non-refundable once started due to the committed nature of group dynamics and prepared materials. Any exceptions are discretionary and rare.</p>
+      <p>Masterminds, group coaching, facilitated learning experiences, and cohort-based programs involve advance preparation and commitments to other participants.</p>
+      <p>These experiences are generally non-refundable once the program has commenced, unless otherwise stated in the enrollment agreement or required by law.</p>
 
-      <h3>One-on-One Advisory and Coaching</h3>
-      <p>Fees for one-on-one advisory, coaching, or consulting engagements are non-refundable once the engagement has begun. Scheduled sessions canceled with less than 48 hours notice may be forfeited without refund.</p>
+      <h3>One-on-One Advisory, Coaching, and Consulting</h3>
+      <p>Private professional engagements involve reserved capacity, preparation, and the allocation of specialized expertise.</p>
+      <p>Fees are generally non-refundable once the engagement has commenced, subject to the applicable service agreement and legal requirements.</p>
+      <p>Unless otherwise agreed, scheduled sessions canceled with less than 48 hours’ notice may be forfeited.</p>
+
+      <h3>Speaking and In-Person Training</h3>
+      <p>Speaking engagements, corporate training, facilitated workshops, and other in-person experiences are governed by their individual agreements or registration terms.</p>
+      <p>These terms may address deposits, payment schedules, travel arrangements, preparation fees, cancellations, rescheduling, and other engagement-specific obligations.</p>
 
       <h3>Physical Products</h3>
-      <p>If we offer physical products, they may be returned within 14 days of delivery in unused, original condition. Return shipping is the customer's responsibility unless the product was defective or shipped incorrectly. Contact us to initiate a return.</p>
+      <p>If physical products are offered, eligible items may be returned within 14 days of delivery in unused, original condition, unless otherwise stated.</p>
+      <p>Return shipping is generally the customer’s responsibility, except when the product is defective, incorrectly shipped, or applicable law provides otherwise.</p>
 
       <h3>How to Request a Refund</h3>
-      <p>To request a refund, email <a href="mailto:support@kadenatate.com">support@kadenatate.com</a> with your order number, the product or service name, and the reason for your request. We will respond within 5 business days.</p>
+      <p>Email <a href="mailto:support@50shadesofpaid.com">support@50shadesofpaid.com</a> with:</p>
+      <ul>
+        <li>Your name</li>
+        <li>Order or invoice number</li>
+        <li>Product, program, or service purchased</li>
+        <li>Purchase date</li>
+        <li>Reason for your request</li>
+      </ul>
+      <p>We aim to respond within five business days.</p>
 
       <h3>Chargebacks</h3>
-      <p>We ask that you contact us before initiating a chargeback with your bank or credit card company. Disputes filed without first contacting us may be contested with the provided evidence of delivery and terms accepted at checkout.</p>
+      <p>If you have a concern regarding a transaction, we encourage you to contact us first so that we have an opportunity to review and resolve the matter.</p>
+      <p>We reserve the right to respond to payment disputes using applicable purchase records, agreements, and evidence of delivery.</p>
+      <p>Nothing in this policy limits your lawful rights to dispute a transaction.</p>
 
       <a href="#top" class="back-to-top">Back to top</a>
     </div>
 
-    <!-- 10 DMCA -->
+    <!-- 10 -->
     <div class="legal-section" id="dmca">
       <span class="section-marker">Section 10</span>
       <h2>DMCA Copyright Notice</h2>
 
-      <p>We respect the intellectual property rights of others and expect our users to do the same. In accordance with the Digital Millennium Copyright Act of 1998 (DMCA), we will respond to claims of copyright infringement on the Site.</p>
+      <p>We respect the intellectual property rights of others and expect those who engage with our company to respect the intellectual property rights of our company and third parties.</p>
+      <p>We review copyright infringement claims in accordance with applicable law, including the Digital Millennium Copyright Act (DMCA).</p>
 
       <h3>Filing a DMCA Notice</h3>
-      <p>If you believe content on our Site infringes your copyright, send a written notice to our designated agent containing:</p>
+      <p>If you believe material appearing on our websites or platforms infringes your copyright, please submit a written notice containing:</p>
       <ul>
-        <li>A physical or electronic signature of the copyright owner or authorized agent</li>
-        <li>Identification of the copyrighted work claimed to be infringed</li>
-        <li>Identification of the material claimed to be infringing, with information reasonably sufficient to locate it (URL or page reference)</li>
-        <li>Your contact information (name, address, phone, email)</li>
-        <li>A statement that you have a good-faith belief that use of the material is not authorized by the copyright owner, its agent, or the law</li>
-        <li>A statement, made under penalty of perjury, that the information in the notice is accurate and that you are the copyright owner or authorized to act on behalf of the owner</li>
+        <li>Your physical or electronic signature</li>
+        <li>Identification of the copyrighted work</li>
+        <li>Identification and location of the allegedly infringing material, such as a URL or page reference</li>
+        <li>Your contact information (name, address, telephone number, and email)</li>
+        <li>A statement of your good-faith belief that the disputed use is not authorized by the copyright owner, its agent, or the law</li>
+        <li>A statement, under penalty of perjury, that the information provided is accurate and that you are authorized to act on behalf of the copyright owner</li>
       </ul>
 
-      <h3>Designated DMCA Agent</h3>
-      <p>Send notices to:</p>
-      <p>
-        <strong>DMCA Agent</strong><br>
-        50 Shades of Paid International, LLC<br>
-        Email: <a href="mailto:support@kadenatate.com">support@kadenatate.com</a><br>
-        Subject line: "DMCA Notice"
-      </p>
+      <h3>Designated Copyright Contact</h3>
+      <p class="legal-address">50 Shades of Paid Intl LLC<br>Doing business as Kadena Tate Intl<br>2917 Spartacus Drive<br>Grand Prairie, Texas 75052<br>United States<br>Email: <a href="mailto:support@50shadesofpaid.com">support@50shadesofpaid.com</a><br>Subject Line: DMCA Notice</p>
 
       <h3>Counter-Notice</h3>
-      <p>If you believe your content was removed in error, you may file a counter-notice with the same elements required for a takedown notice, along with a statement consenting to jurisdiction of the federal court in your district.</p>
+      <p>If you believe material was removed because of a mistake or misidentification, you may submit a counter-notice that satisfies applicable statutory requirements.</p>
 
       <h3>Repeat Infringers</h3>
-      <p>We reserve the right to terminate accounts of users who repeatedly infringe copyrights.</p>
+      <p>We reserve the right to terminate access to our platforms and services for users who repeatedly infringe intellectual property rights, in accordance with applicable law.</p>
 
       <h3>False Claims</h3>
-      <p>Knowingly filing a false DMCA notice may result in liability for damages, including costs and attorney fees, under Section 512(f) of the DMCA.</p>
+      <p>Knowingly submitting materially false copyright infringement claims or counter-notices may result in legal liability under applicable law.</p>
 
       <a href="#top" class="back-to-top">Back to top</a>
     </div>
@@ -816,23 +1071,43 @@ footer .logo { height: 64px; }
   <div class="legal-cta-inner">
     <span class="eyebrow">Questions</span>
     <h2>Still have <em>questions?</em></h2>
-    <p>If anything on this page is unclear, if you want to exercise a privacy right, or if you need to send a formal notice, reach out directly and we will respond promptly.</p>
-    <a href="mailto:support@kadenatate.com" class="btn">Email Support</a>
+    <p>Clarity is part of our commitment to doing good business.</p>
+    <p>If you have questions about our policies, purchases, professional engagements, privacy practices, licensing arrangements, or intellectual property, we welcome your correspondence.</p>
+    <p>All email correspondence should be directed to <a href="mailto:support@50shadesofpaid.com">support@50shadesofpaid.com</a>.</p>
+    <p>For written business correspondence:</p>
+    <p class="legal-address">50 Shades of Paid Intl LLC, DBA Kadena Tate Intl<br>2917 Spartacus Drive<br>Grand Prairie, Texas 75052<br>United States</p>
+    <a href="mailto:support@50shadesofpaid.com" class="btn">Email Support</a>
   </div>
 </section>
 
 <!-- FOOTER -->
-<footer><div class="wrap">
-<div class="foot">
-<div class="fbrand"><a class="mark" href="/"><img class="logo" src="/images/kadena-tate-logo.png" alt="Kadena Tate" width="700" height="203"></a>
-<p>Founder, <a href="https://50shadesofpaid.com/" target="_blank" rel="noopener">50 Shades of Paid®</a></p>
-<p>Based in Dallas, Texas</p>
-<p><a href="mailto:support@kadenatate.com">support@kadenatate.com</a></p></div>
-<ul><li><a href="/about">About</a></li><li><a href="/journal">Journal</a></li><li><a href="/contact">Contact</a></li><li><a href="/legal" aria-current="page">Legal</a></li></ul>
-<ul><li><a href="/media">Media</a></li><li><a href="/testimonials">Case Studies</a></li><li><a href="https://www.linkedin.com/newsletters/50-shades-of-paid-7456008713242562561/" target="_blank" rel="noopener">Newsletter</a></li><li><a href="/work-with-me">Work with Me</a></li></ul>
+<footer class="sitefoot">
+<div class="sf-wrap">
+<a class="sf-logo" href="/"><img src="/images/kadena-tate-logo.png" alt="Kadena Tate" width="700" height="203"></a>
+<div class="sf-brand">
+<p class="sf-role">Revenue Strategist &amp; Subscription Business Architect</p>
+<p>Founder, 50 Shades of Paid Intl LLC</p>
+<p>Business education, strategic advisory, and transformative learning experiences for entrepreneurs, executives, and organizations.</p>
+<p>Based in Dallas, Texas. Serving clients worldwide.</p>
+<p><a href="mailto:support@50shadesofpaid.com">support@50shadesofpaid.com</a></p>
 </div>
-<p class="copy">Copyright 2027 Kadena Tate International. All Rights Reserved. kadenatate.com</p>
-</div></footer>
+<div class="sf-cols">
+<nav aria-label="Explore"><h2>Explore</h2><ul><li><a href="/about">About Kadena</a></li><li><a href="/journal">Journal</a></li><li><a href="/testimonials">Case Studies</a></li><li><a href="/media">Media &amp; Press</a></li><li><a href="https://www.linkedin.com/newsletters/50-shades-of-paid-7456008713242562561/" target="_blank" rel="noopener">Newsletter</a></li></ul></nav>
+<nav aria-label="Work With Me"><h2>Work With Me</h2><ul><li><a href="/the-study">The Study</a></li><li><a href="/the-salon">The Salon</a></li><li><a href="/the-advisory">The Advisory</a></li><li><a href="/strategic-partnerships">Speaking &amp; Training</a></li><li><a href="/contact">Contact</a></li></ul></nav>
+</div>
+<div class="sf-company"><h2>Our Company</h2>
+<p><a href="https://50shadesofpaid.com/" target="_blank" rel="noopener">50 Shades of Paid® <span aria-hidden="true">↗</span></a></p>
+<p class="sf-note">Business growth decision tools, strategic resources, and revenue model innovation.</p></div>
+<div class="sf-social">
+<a href="https://www.linkedin.com/in/kadena/" target="_blank" rel="noopener" aria-label="Kadena Tate on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5V20M4 4.6v.4M9.5 20V9.5M9.5 14a4.5 4.5 0 0 1 9 0v6"/></svg></a>
+</div>
+</div>
+<div class="sf-legal"><div class="sf-wrap">
+<p>KadenaTate.com is owned and operated by 50 Shades of Paid Intl LLC, doing business as Kadena Tate Intl.</p>
+<p>© 2026 50 Shades of Paid Intl LLC. All rights reserved.</p>
+<p class="sf-links"><a href="/legal#privacy">Privacy Policy</a><span aria-hidden="true">·</span><a href="/legal#terms">Terms &amp; Conditions</a><span aria-hidden="true">·</span><a href="/legal#refund">Refund Policy</a><span aria-hidden="true">·</span><a href="/legal#cookies">Cookie Preferences</a><span aria-hidden="true">·</span><a href="/legal">Legal</a></p>
+</div></div>
+</footer>
 
 <script>
 // Mobile nav toggle
