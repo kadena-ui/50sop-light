@@ -522,7 +522,7 @@ footer.sitefoot{background:#F7F1E5;border-top:1px solid #DDD0B6;padding:0;margin
 <div class="sf-legal"><div class="sf-wrap">
 <p>KadenaTate.com is owned and operated by 50 Shades of Paid Intl LLC, doing business as Kadena Tate Intl.</p>
 <p>© 2026 50 Shades of Paid Intl LLC. All rights reserved.</p>
-<p class="sf-links"><a href="/legal#privacy">Privacy Policy</a><span aria-hidden="true">·</span><a href="/legal#terms">Terms &amp; Conditions</a><span aria-hidden="true">·</span><a href="/legal#refund">Refund Policy</a><span aria-hidden="true">·</span><a href="/legal#cookies">Cookie Preferences</a><span aria-hidden="true">·</span><a href="/legal">Legal</a></p>
+<p class="sf-links"><a href="/legal#privacy">Privacy Policy</a><span aria-hidden="true">·</span><a href="/legal#terms">Terms &amp; Conditions</a><span aria-hidden="true">·</span><a href="/legal#refund">Refund Policy</a><span aria-hidden="true">·</span><a href="/legal#cookies" data-cookie-prefs>Cookie Preferences</a><span aria-hidden="true">·</span><a href="/legal">Legal</a></p>
 </div></div>
 </footer>
 
@@ -531,5 +531,6 @@ const tg=document.querySelector('.toggle'),mn=document.getElementById('menu');tg
 document.querySelectorAll(".copybtn").forEach(b=>b.addEventListener('click',async()=>{const el=document.getElementById(b.dataset.t);const txt=[...el.querySelectorAll('p')].map(p=>p.textContent).join('\n\n');const was=b.textContent;try{await navigator.clipboard.writeText(txt);b.textContent='Copied'}catch(e){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected. Press Copy.'}setTimeout(()=>b.textContent=was,2200)}));
 </script>
 
+<script src="/cookie-consent.js" defer></script>
 </body>
 </html>
